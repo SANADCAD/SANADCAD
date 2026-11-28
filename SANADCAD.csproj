@@ -6,7 +6,7 @@
     <AssemblyName>SANADCAD</AssemblyName>
     <Product>SANAD CAD</Product>
     <AssemblyTitle>SANAD CAD</AssemblyTitle>
-    <Version>2.5.0</Version>
+    <Version>2.5.1</Version>
     <Authors>SANAD CAD Contributors</Authors>
     <ApplicationIcon>assets\sanadcad.ico</ApplicationIcon>
     <RootNamespace>CadSketch</RootNamespace>

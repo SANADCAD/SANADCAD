@@ -2,6 +2,12 @@
 
 All notable changes follow [Semantic Versioning](https://semver.org/).
 
+## [2.5.1] — 2026-11-28 (Security & Privacy Hardened Release)
+### Security & Privacy
+- **Mandatory AI Bridge Auth for Sensitive Ops:** Enforced `X-CadSketch-Token` (CSPRNG session token or `CADSKETCH_API_TOKEN`) on `SAVE`, `EXPORT`, `XREF`, `FLOORPLAN`, `SHEET`, and `RENDER path=` requests in `AiAgentBridge.cs`.
+- **Supply-Chain Hardening:** Pinned all GitHub Actions in `.github/workflows/*.yml` to full 40-char Commit SHAs and required `HOSTINGER_SSH_KNOWN_HOSTS` verification.
+- **Clean History & Privacy:** Removed personal developer paths, old logo assets, and precompiled `.cso` artifacts.
+
 ## [2.5.0] — 2026-11-28 (SANAD CAD Open-Source Release Prep)
 ### Added
 - **Rebranded Identity:** Renamed application branding, window titles, and product metadata to **SANAD CAD**, with custom multi-resolution icon (`assets/sanadcad.ico`, `assets/sanadcad_icon.png`), while maintaining 100% `.cadsketch` v1–v5 compatibility.

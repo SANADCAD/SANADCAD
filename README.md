@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/SANADCAD/SANADCAD/releases/latest">
-    <img src="https://img.shields.io/badge/Download_SANAD_CAD-v2.5.0_(Windows_x64)-0078D4?style=for-the-badge&logo=windows" alt="Download SANAD CAD v2.5.0" />
+    <img src="https://img.shields.io/badge/Download_SANAD_CAD-v2.5.1_(Windows_x64)-0078D4?style=for-the-badge&logo=windows" alt="Download SANAD CAD v2.5.1" />
   </a>
   <a href="https://github.com/SANADCAD/SANADCAD/actions">
     <img src="https://img.shields.io/github/actions/workflow/status/SANADCAD/SANADCAD/ci-build-test.yml?style=for-the-badge&label=CI%20Build" alt="CI Build" />
