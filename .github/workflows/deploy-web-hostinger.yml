@@ -8,13 +8,28 @@ on:
 jobs:
   deploy-hostinger-vps:
     runs-on: ubuntu-latest
-    if: ${{ secrets.HOSTINGER_HOST != '' && secrets.HOSTINGER_USER != '' && secrets.HOSTINGER_SSH_KEY != '' }}
 
     steps:
+      - name: Check Hostinger Secrets Configuration
+        id: check_secrets
+        env:
+          HOST_VAL: ${{ secrets.HOSTINGER_HOST }}
+          USER_VAL: ${{ secrets.HOSTINGER_USER }}
+          KEY_VAL: ${{ secrets.HOSTINGER_SSH_KEY }}
+        run: |
+          if [ -z "$HOST_VAL" ] || [ -z "$USER_VAL" ] || [ -z "$KEY_VAL" ]; then
+            echo "configured=false" >> "$GITHUB_OUTPUT"
+            echo "Hostinger VPS secrets are not configured yet; skipping deploy."
+          else
+            echo "configured=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Checkout repository
+        if: steps.check_secrets.outputs.configured == 'true'
         uses: actions/checkout@v4
 
       - name: Prepare static web documentation bundle
+        if: steps.check_secrets.outputs.configured == 'true'
         run: |
           mkdir -p dist-web
           cp README.md ARCHITECTURE.md ROADMAP.md CHANGELOG.md DEVELOPMENT_COMPLETION_MATRIX.md dist-web/
@@ -22,11 +37,13 @@ jobs:
           cp assets/sanadcad_icon.png dist-web/assets/ || true
 
       - name: Setup SSH Agent from GitHub Secrets
+        if: steps.check_secrets.outputs.configured == 'true'
         uses: webfactory/ssh-agent@v0.9.0
         with:
           ssh-private-key: ${{ secrets.HOSTINGER_SSH_KEY }}
 
       - name: Add VPS Host Key & Sync over SSH
+        if: steps.check_secrets.outputs.configured == 'true'
         env:
           VPS_HOST: ${{ secrets.HOSTINGER_HOST }}
           VPS_USER: ${{ secrets.HOSTINGER_USER }}
@@ -37,6 +54,6 @@ jobs:
           rsync -avz --delete dist-web/ "$VPS_USER@$VPS_HOST:$VPS_DIR/"
 
       - name: Verify HTTPS Endpoint (if configured)
-        if: ${{ secrets.HOSTINGER_HTTPS_URL != '' }}
+        if: steps.check_secrets.outputs.configured == 'true' && secrets.HOSTINGER_HTTPS_URL != ''
         run: |
           curl -fsSLI "${{ secrets.HOSTINGER_HTTPS_URL }}"
