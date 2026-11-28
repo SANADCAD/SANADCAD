@@ -12,4 +12,4 @@ We are committed to providing a welcoming, respectful, and inclusive environment
 - Publishing private information or unauthorized secrets.
 - Submitting intentionally malicious code, backdoors, or deceptive test results.
 
-Maintainers may remove unacceptable comments or restrict participation for repeated violations. To report an incident privately, contact the maintainers via [GitHub Security/Private Contact](https://github.com/SANADCAD/SANADCAD/security/advisories/new) or GitHub Discussions.
+Maintainers may remove unacceptable comments or restrict participation for repeated violations. To report an incident privately, contact **`sanadcad@gmail.com`** or use GitHub Discussions.
