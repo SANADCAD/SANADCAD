@@ -26,7 +26,15 @@
   </a>
 </p>
 
-**SANAD CAD** *(formerly CadSketch Studio)* is a high-performance Windows 3D CAD, BIM, Parametric Modeling, and Direct3D 11/12 GPU PBR & Path Tracing application built on **.NET 8 LTS (C# 12 + AVX2 SIMD)** and **HLSL Shader Model 5.0**.
+**SANAD CAD** *(formerly CadSketch Studio)* is a high-performance Windows 3D CAD, BIM, Parametric Modeling, and Direct3D 11/12 GPU PBR & Path Tracing application built on **.NET 8 LTS (C# 12 + AVX2 SIMD)** and **HLSL Shader Model 5.0** — licensed under **GNU AGPL-3.0**.
+
+## Help Us Build SANAD CAD
+
+We invite **volunteer engineers, C#/.NET developers, HLSL/DirectX 12 & WebGPU programmers, CAD/BIM specialists, UI/UX designers, and technical writers** worldwide to join us in building a truly open-source, high-performance engineering platform!
+
+- **Start Here:** Browse [`good first issue`](https://github.com/SANADCAD/SANADCAD/issues?q=is%3Aopen+label%3A%22good+first+issue%22) or [`help wanted`](https://github.com/SANADCAD/SANADCAD/issues?q=is%3Aopen+label%3A%22help+wanted%22) tasks.
+- **Workflow:** Read [CONTRIBUTING.md](./CONTRIBUTING.md) (`Fork → Clone → Build → Branch → Test → PR`) and [PLUGINS_GUIDE.md](./PLUGINS_GUIDE.md).
+- **ساهم معنا في بناء SANAD CAD:** نرحب بجميع المطورين والمهندسين المتطوعين من كل أنحاء العالم للمساهمة في تطوير محركات الهندسة، الـ BIM، كرت الشاشة (`Direct3D 12 / DXR / WebGPU`)، الذكاء الاصطناعي، والاختبارات. راجع [دليل المساهمة](./CONTRIBUTING.md) والمهام المفتوحة للبدء!
 
 ---
 
@@ -82,7 +90,11 @@
 - [ARCHITECTURE.md](./ARCHITECTURE.md) — Modular engine architecture (Geometry, GPU, PBR, BIM, AI/MCP)
 - [DEVELOPMENT_COMPLETION_MATRIX.md](./DEVELOPMENT_COMPLETION_MATRIX.md) — Honest feature status (`VERIFIED` / `TESTED` / `PARTIAL` / `BLOCKED`)
 - [ROADMAP.md](./ROADMAP.md) — Actionable community development tasks
-- [CONTRIBUTING.md](./CONTRIBUTING.md) · [SECURITY.md](./SECURITY.md) · [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md) · [CHANGELOG.md](./CHANGELOG.md) · [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md)
+- [CONTRIBUTING.md](./CONTRIBUTING.md) · [CONTRIBUTORS.md](./CONTRIBUTORS.md) · [PLUGINS_GUIDE.md](./PLUGINS_GUIDE.md) · [SECURITY.md](./SECURITY.md) · [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md) · [CHANGELOG.md](./CHANGELOG.md) · [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md)
+
+## Contributors
+
+SANAD CAD is built by an open-source community under **AGPL-3.0**. Every merged contributor is recognized in [CONTRIBUTORS.md](./CONTRIBUTORS.md) and in our release notes. Want to see your name there? Pick an open task in [Issues](https://github.com/SANADCAD/SANADCAD/issues) and open a Pull Request!
 
 ---
 
