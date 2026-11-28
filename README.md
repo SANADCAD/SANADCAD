@@ -113,9 +113,9 @@ SANAD CAD is built by an open-source community under **AGPL-3.0**. Every merged 
 
 ## الدعم والتحديثات والتواصل (Contact, Updates & Support)
 
-نرحب بجميع المطورين والمهندسين والمهتمين للمساهمة أو متابعة التحديثات أو تقديم الدعم والرعاية لتطوير **SANAD CAD**:
+نرحب بجميع المطورين والمهندسين والمهتمين للمساهمة أو متابعة التحديثات أو تقديم الدعم لتطوير **SANAD CAD**:
 
-- **التواصل المباشر مع مؤسس ومشرف المشروع (للدعم، الشراكات، أو التحديثات):** `waelll_ra@hotmail.com`
-- **مناقشات المجتمع والأفكار الجديدة:** [GitHub Discussions](https://github.com/SANADCAD/SANADCAD/discussions)
+- **مناقشات المجتمع والأفكار والشراكات:** [GitHub Discussions](https://github.com/SANADCAD/SANADCAD/discussions)
 - **الإبلاغ عن الأخطاء أو المساهمة البرمجية:** [GitHub Issues](https://github.com/SANADCAD/SANADCAD/issues) (ابدأ بمهام `good first issue`)
+- **الإبلاغ الخاص عن الثغرات الأمنية:** [GitHub Security Advisories](https://github.com/SANADCAD/SANADCAD/security/advisories/new)
 - **متابعة الإصدارات والتحديثات:** اضغط **Watch → Releases** أعلى الصفحة ليصلك إشعار فوري عند صدور أي نسخة جديدة.

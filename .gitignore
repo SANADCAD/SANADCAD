@@ -9,11 +9,12 @@ obj/
 *.bak
 *.log
 
-# Compiled binaries & archives (attach SANADCAD.exe to GitHub Releases)
+# Compiled binaries, shaders & archives (attach SANADCAD.exe to GitHub Releases)
 *.exe
 *.dll
 *.pdb
 *.zip
+shaders/*.cso
 
 # Secrets, keys & local environment configs (NEVER commit)
 .env

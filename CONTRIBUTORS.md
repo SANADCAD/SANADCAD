@@ -8,7 +8,7 @@
 3. **GitHub Contributors Graph & CODEOWNERS:** Active maintainers of specific subsystems (`Geometry`, `GPU Compute`, `BIM`, `Rendering`, `AI/MCP`) may be invited to join `.github/CODEOWNERS`.
 
 ## Maintainers & Contributors
-- **Project Founder & Lead Maintainer:** `waelllsh10-prog` (`waelll_ra@hotmail.com`)
+- **Project Founder & Lead Maintainer:** [@waelllsh10-prog](https://github.com/waelllsh10-prog)
 - *Your name here!* — See [CONTRIBUTING.md](./CONTRIBUTING.md) and [Good First Issues](https://github.com/SANADCAD/SANADCAD/issues?q=is%3Aopen+label%3A%22good+first+issue%22) to make your first contribution.
 
 ---
