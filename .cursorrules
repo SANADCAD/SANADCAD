@@ -1,0 +1,8 @@
+Read and strictly follow `AGENTS.md` in the workspace root.
+
+Key rules:
+1. `CadSketch-Studio.exe` is the ONLY canonical executable (built via `.\build.ps1`). Never leave forked `.exe` files behind; stop `CadSketch*` before building, run `.\verify.ps1` and `.\verify-gpu-studio.ps1 -AssemblyName CadSketch-Studio.exe`, and relaunch `CadSketch-Studio.exe`.
+2. Always respond to the user concisely in Arabic with clickable `file:///c:/Users/wael/Desktop/cad/...` links.
+3. Strict C# 5.0 syntax ONLY (`C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe`): NO `$"..."`, `?.`, `out var`, `nameof`, tuple literals, or expression-bodied members. Add any new `.cs` file to `build.ps1`.
+4. In Windows PowerShell 5.1, do not use `&&`; use `; if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }`.
+5. For 3D modeling/drawing requests, connect to `http://127.0.0.1:18765` (`GET /state`, `POST /draw` in Right-Handed Z-Up coordinates, `GET /render.png?w=1600&h=900&samples=32`), visually inspect the rendered PNG, and activate `GPULIVE`.

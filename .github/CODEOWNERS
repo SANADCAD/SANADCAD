@@ -1,0 +1,26 @@
+# Default owner for SANAD CAD repository
+* @sanad-cad-maintainers
+
+# Core Geometry & CAD Kernel
+/Geometry.cs @sanad-cad-maintainers
+/HalfEdgeTopology.cs @sanad-cad-maintainers
+/ExtrusionKernel.cs @sanad-cad-maintainers
+/FaceSubdivision.cs @sanad-cad-maintainers
+/SolidBoolean.cs @sanad-cad-maintainers
+/OpenCascadeBridge.cs @sanad-cad-maintainers
+
+# GPU Compute, Direct3D 11/12 & Path Tracing
+/Studio.hlsl @sanad-cad-maintainers
+/GeometryCompute.hlsl @sanad-cad-maintainers
+/PathTracerCompute.hlsl @sanad-cad-maintainers
+/D3D11PbrEngine.cs @sanad-cad-maintainers
+/Dx12RayTracingEngine.cs @sanad-cad-maintainers
+/GpuGeometryCompute.cs @sanad-cad-maintainers
+/GpuPathTracer.cs @sanad-cad-maintainers
+/UnifiedSceneBuffers.cs @sanad-cad-maintainers
+
+# Security, Bridge & Build
+/SecurityAndStability.cs @sanad-cad-maintainers
+/AiAgentBridge.cs @sanad-cad-maintainers
+/SANADCAD.csproj @sanad-cad-maintainers
+/.github/ @sanad-cad-maintainers

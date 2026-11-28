@@ -1,0 +1,119 @@
+# CadSketch materials and texture maps
+newmtl material_0
+Ka 0.1 0.1 0.1
+Kd 1 1 1
+Ks 0.12 0.12 0.12
+Ns 1
+d 1
+Ni 1
+illum 2
+map_Kd architecture_assets/material_0.png
+
+newmtl material_1
+Ka 0.1 0.1 0.1
+Kd 0.89411764705882357 0.8666666666666667 0.788235294117647
+Ks 0.12 0.12 0.12
+Ns 39.32231404958678
+d 1
+Ni 1
+illum 2
+
+newmtl material_2
+Ka 0.1 0.1 0.1
+Kd 1 1 1
+Ks 0.12 0.12 0.12
+Ns 13.4320987654321
+d 1
+Ni 1
+illum 2
+map_Kd architecture_assets/material_2.png
+
+newmtl material_3
+Ka 0.1 0.1 0.1
+Kd 1 1 1
+Ks 0.12 0.12 0.12
+Ns 1
+d 1
+Ni 1
+illum 2
+map_Kd architecture_assets/material_3.png
+
+newmtl material_4
+Ka 0.1 0.1 0.1
+Kd 1 1 1
+Ks 0.65 0.65 0.65
+Ns 136.88888888888889
+d 1
+Ni 1
+illum 2
+map_Kd architecture_assets/material_4.png
+
+newmtl material_5
+Ka 0.1 0.1 0.1
+Kd 1 1 1
+Ks 0.65 0.65 0.65
+Ns 136.88888888888889
+d 1
+Ni 1
+illum 2
+map_Kd architecture_assets/material_5.png
+
+newmtl material_6
+Ka 0.1 0.1 0.1
+Kd 1 1 1
+Ks 0.65 0.65 0.65
+Ns 136.88888888888889
+d 1
+Ni 1
+illum 2
+map_Kd architecture_assets/material_6.png
+
+newmtl material_7
+Ka 0.1 0.1 0.1
+Kd 0.63921568627450975 0.803921568627451 0.84313725490196079
+Ks 0.12 0.12 0.12
+Ns 1
+d 0.3
+Ni 1.5
+illum 4
+
+newmtl material_8
+Ka 0.1 0.1 0.1
+Kd 1 1 1
+Ks 0.65 0.65 0.65
+Ns 136.88888888888889
+d 1
+Ni 1
+illum 2
+map_Kd architecture_assets/material_8.png
+
+newmtl material_9
+Ka 0.1 0.1 0.1
+Kd 1 1 1
+Ks 0.65 0.65 0.65
+Ns 136.88888888888889
+d 1
+Ni 1
+illum 2
+map_Kd architecture_assets/material_9.png
+
+newmtl material_10
+Ka 0.1 0.1 0.1
+Kd 1 1 1
+Ks 0.65 0.65 0.65
+Ns 136.88888888888889
+d 1
+Ni 1
+illum 2
+map_Kd architecture_assets/material_10.png
+
+newmtl material_11
+Ka 0.1 0.1 0.1
+Kd 1 1 1
+Ks 0.65 0.65 0.65
+Ns 136.88888888888889
+d 1
+Ni 1
+illum 2
+map_Kd architecture_assets/material_11.png
+

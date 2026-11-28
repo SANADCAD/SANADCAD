@@ -1,0 +1,56 @@
+# SANAD CAD — Open-Source 3D CAD, BIM & GPU PBR Studio
+
+<p align="center">
+  <img src="assets/sanadcad_icon.png" alt="SANAD CAD Icon" width="140" />
+</p>
+
+**SANAD CAD** *(formerly CadSketch Studio)* is a high-performance Windows 3D CAD, BIM, Parametric Modeling, and Direct3D 11/12 GPU PBR & Path Tracing application built on **.NET 8 LTS (C# 12 + AVX2 SIMD)** and **HLSL Shader Model 5.0**.
+
+> **License Status:** Prepared under the proposed **AGPL-3.0** license ([LICENSE](./LICENSE)) pending final project owner sign-off. Do not distribute as final until approved by the project owner.
+
+---
+
+## المميزات الرئيسية (العربية)
+
+- **نمذجة هندسية مباشرة ومعمارية (CAD / BIM):**
+  - رسم ثنائي وثلاثي الأبعاد (`Line`, `Rectangle`, `Circle`, `Arc`, `Bezier`, `Spline`, `Text3D`) مع نظام التقاط واستنتاج دقيق (`Snapping & Inference`).
+  - بثق ثنائي الاتجاه (`Bidirectional Push/Pull`) مع دعم البثق المائل عبر `Shift + Push/Pull`، وعمليات المجسمات الصلبة (`SolidBoolean`, `Fillet`, `Chamfer`, `Shell`, `Loft`, `Sweep`).
+  - عناصر **BIM** ذكية (`Walls`, `Slabs`, `Stairs`, `Roofs`, `Columns`, `Beams`, `CurtainWalls`, `Railings`, `Levels`)، جداول حصر الكميات (`CSV`)، وربط المشاريع الخارجية (`XREF`)، ولوحات تنفيذية (`PDF / SVG`).
+  - **الاحتفاظ بالجلسة (`Session Persistence`)** وقائمة **`File → Open Recent`** وبيئات العمل (`2D CAD`, `3D Modeling`, `BIM Architecture`, `GPU Render Studio`).
+  - **توافق كامل** مع جميع ملفات `.cadsketch` السابقة (الإصدارات `1–5`).
+- **محرك GPU Compute والرندر الفيزيائي:**
+  - حسابات هندسية متوازية على كرت الشاشة (`CSTransformVertices`, `CSBatchDistances`, `CSBatchRayPick`, `CSBroadPhaseClash` بتعقيد ذاكرة `O(N+K)`).
+  - رندر حي فوري (`Direct3D 11 PBR`: ظلال `4096 PCSS`, `SSR`, `SSAO`, انكسار الماء والزجاج، `ACES Tone Mapping`).
+  - تتبع مسارات ضوئية (`GPU Monte Carlo Path Tracer`) مع `BVH`، `Adaptive Sampling`، `Denoising`، وفحص قدرات **DirectX 12 DXR** (`Tier 1.1`).
+- **الذكاء الاصطناعي والأتمتة (`AI Bridge & MCP`):**
+  - خادم محلي آمن على `http://127.0.0.1:18765` (`/state`, `/draw`, `/mcp`, `/render.png`) ومجلد أوامر حي `ai-bridge/inbox/`.
+
+---
+
+## Key Features (English)
+
+- **CAD / BIM & Parametric Modeling:** Direct modeling, bidirectional & slope-preserving `Shift + Push/Pull`, `HalfEdgeTopology` healing, `SolidBoolean`, `GeometryNodeGraph`, `MaterialNode` graphs, `BIM Families`, `XREF` linking, and `PDF/SVG` construction sheets.
+- **GPU-First Compute & Rendering:** D3D11 Compute Shaders (`cs_5_0`), `UnifiedSceneBufferCache`, `InstancedPrototypeGroup`, `VramMemoryManager` (LRU Out-of-Core), Hardware GPU Timestamp benchmarks, live Direct3D 11 PBR viewport, and GPU Monte Carlo Path Tracing.
+- **File Exchange:** Native `.cadsketch` (`v1–v5`), `STEP AP214`, `IFC`, `GLB/glTF`, `USDA`, `DAE (COLLADA)`, `OBJ+MTL`, `STL`, `3MF`, `DXF (ASCII)`, `PDF`, `SVG`.
+
+---
+
+## Quick Start (Build & Run)
+
+- **Requirements:** Windows 10/11 (x64), [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0), Direct3D 11 GPU (Direct3D 12 / DXR optional).
+- **Build:**
+  ```powershell
+  powershell -NoProfile -ExecutionPolicy Bypass -File .\build.ps1
+  ```
+- **Verify:**
+  ```powershell
+  powershell -NoProfile -ExecutionPolicy Bypass -File .\verify.ps1
+  powershell -NoProfile -ExecutionPolicy Bypass -File .\verify-gpu-studio.ps1 -AssemblyName SANADCAD.exe
+  ```
+
+## Documentation
+- [BUILDING.md](./BUILDING.md) — Clean-repo build & developer setup guide
+- [ARCHITECTURE.md](./ARCHITECTURE.md) — Modular engine architecture (Geometry, GPU, PBR, BIM, AI/MCP)
+- [DEVELOPMENT_COMPLETION_MATRIX.md](./DEVELOPMENT_COMPLETION_MATRIX.md) — Honest feature status (`VERIFIED` / `TESTED` / `PARTIAL` / `BLOCKED`)
+- [ROADMAP.md](./ROADMAP.md) — Actionable community development tasks
+- [CONTRIBUTING.md](./CONTRIBUTING.md) · [SECURITY.md](./SECURITY.md) · [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md) · [CHANGELOG.md](./CHANGELOG.md) · [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md)

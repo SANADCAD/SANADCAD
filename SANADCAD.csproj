@@ -1,0 +1,143 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <!-- Official unified .NET 8 LTS target framework (C# 12 + RyuJIT + Hardware SIMD AVX2 + System.Text.Json) -->
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <AssemblyName>SANADCAD</AssemblyName>
+    <Product>SANAD CAD</Product>
+    <AssemblyTitle>SANAD CAD</AssemblyTitle>
+    <Version>2.5.0</Version>
+    <Authors>SANAD CAD Contributors</Authors>
+    <ApplicationIcon>assets\sanadcad.ico</ApplicationIcon>
+    <RootNamespace>CadSketch</RootNamespace>
+    <UseWPF>true</UseWPF>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <Optimize>true</Optimize>
+    <PublishSingleFile>true</PublishSingleFile>
+    <SelfContained>true</SelfContained>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <StartupObject>CadSketch.MainWindow</StartupObject>
+    <ShaderOutputDir>$(IntermediateOutputPath)shaders\</ShaderOutputDir>
+  </PropertyGroup>
+
+  <!-- Compile all 13 Direct3D 11 HLSL shaders (Graphics vs_4_0/ps_4_0 + Compute cs_5_0) before embedding -->
+  <Target Name="CompileStudioShaders" BeforeTargets="AssignTargetPaths">
+    <MakeDir Directories="$(ShaderOutputDir)" />
+    <Exec Command="powershell.exe -NoProfile -ExecutionPolicy Bypass -Command &quot;$ErrorActionPreference='Stop'; Add-Type -TypeDefinition 'using System;using System.IO;using System.Runtime.InteropServices;public static class S{[DllImport(\&quot;d3dcompiler_47.dll\&quot;,ExactSpelling=true)]static extern int D3DCompileFromFile([MarshalAs(UnmanagedType.LPWStr)]string f,IntPtr d,IntPtr i,[MarshalAs(UnmanagedType.LPStr)]string e,[MarshalAs(UnmanagedType.LPStr)]string p,uint f1,uint f2,out IntPtr b,out IntPtr er);[UnmanagedFunctionPointer(CallingConvention.StdCall)]delegate IntPtr V(IntPtr b);static IntPtr G(IntPtr b,int s){return((V)Marshal.GetDelegateForFunctionPointer(Marshal.ReadIntPtr(Marshal.ReadIntPtr(b),s*IntPtr.Size),typeof(V)))(b);}public static void C(string f,string e,string o){IntPtr b,er;string pr=e.StartsWith(\&quot;CS\&quot;)?\&quot;cs_5_0\&quot;:(e.StartsWith(\&quot;VS\&quot;)?\&quot;vs_4_0\&quot;:\&quot;ps_4_0\&quot;);int st=D3DCompileFromFile(f,IntPtr.Zero,new IntPtr(1),e,pr,0,0,out b,out er);try{if(st&lt;0)throw new Exception(er==IntPtr.Zero?e:Marshal.PtrToStringAnsi(G(er,3)));byte[] by=new byte[G(b,4).ToInt32()];Marshal.Copy(G(b,3),by,0,by.Length);File.WriteAllBytes(o,by);}finally{if(er!=IntPtr.Zero)Marshal.Release(er);if(b!=IntPtr.Zero)Marshal.Release(b);}}}'; foreach($e in 'VSMain','PSMain','PSGBuffer','VSShadow','VSScreen','PSAccumulate','PSResolve','PSSky'){[S]::C('$(MSBuildProjectDirectory)\Studio.hlsl',$e,'$(ShaderOutputDir)'+$e+'.cso')}; foreach($e in 'CSTransformVertices','CSBatchDistances','CSBatchRayPick','CSBroadPhaseClash'){[S]::C('$(MSBuildProjectDirectory)\GeometryCompute.hlsl',$e,'$(ShaderOutputDir)'+$e+'.cso')}; foreach($e in 'CSPathTrace','CSPathResolve','CSPathDenoise'){[S]::C('$(MSBuildProjectDirectory)\PathTracerCompute.hlsl',$e,'$(ShaderOutputDir)'+$e+'.cso')}&quot;" />
+    <ItemGroup>
+      <EmbeddedResource Include="$(ShaderOutputDir)VSMain.cso" LogicalName="CadSketch.Shader.VSMain" />
+      <EmbeddedResource Include="$(ShaderOutputDir)PSMain.cso" LogicalName="CadSketch.Shader.PSMain" />
+      <EmbeddedResource Include="$(ShaderOutputDir)PSGBuffer.cso" LogicalName="CadSketch.Shader.PSGBuffer" />
+      <EmbeddedResource Include="$(ShaderOutputDir)VSShadow.cso" LogicalName="CadSketch.Shader.VSShadow" />
+      <EmbeddedResource Include="$(ShaderOutputDir)VSScreen.cso" LogicalName="CadSketch.Shader.VSScreen" />
+      <EmbeddedResource Include="$(ShaderOutputDir)PSAccumulate.cso" LogicalName="CadSketch.Shader.PSAccumulate" />
+      <EmbeddedResource Include="$(ShaderOutputDir)PSResolve.cso" LogicalName="CadSketch.Shader.PSResolve" />
+      <EmbeddedResource Include="$(ShaderOutputDir)PSSky.cso" LogicalName="CadSketch.Shader.PSSky" />
+      <EmbeddedResource Include="$(ShaderOutputDir)CSTransformVertices.cso" LogicalName="CadSketch.Shader.CSTransformVertices" />
+      <EmbeddedResource Include="$(ShaderOutputDir)CSBatchDistances.cso" LogicalName="CadSketch.Shader.CSBatchDistances" />
+      <EmbeddedResource Include="$(ShaderOutputDir)CSBatchRayPick.cso" LogicalName="CadSketch.Shader.CSBatchRayPick" />
+      <EmbeddedResource Include="$(ShaderOutputDir)CSBroadPhaseClash.cso" LogicalName="CadSketch.Shader.CSBroadPhaseClash" />
+      <EmbeddedResource Include="$(ShaderOutputDir)CSPathTrace.cso" LogicalName="CadSketch.Shader.CSPathTrace" />
+      <EmbeddedResource Include="$(ShaderOutputDir)CSPathResolve.cso" LogicalName="CadSketch.Shader.CSPathResolve" />
+      <EmbeddedResource Include="$(ShaderOutputDir)CSPathDenoise.cso" LogicalName="CadSketch.Shader.CSPathDenoise" />
+    </ItemGroup>
+  </Target>
+
+  <!-- Embedded 1K Scanned PBR Textures & HDR IBL Environment Maps (parity with build.ps1) -->
+  <ItemGroup>
+    <EmbeddedResource Include="assets\grass-lawn-v2.jpg" LogicalName="CadSketch.GrassLawn" />
+    <EmbeddedResource Include="assets\sanadcad.ico" LogicalName="CadSketch.Assets.sanadcad.ico" />
+    <EmbeddedResource Include="assets\sanadcad_logo.png" LogicalName="CadSketch.Assets.sanadcad_logo.png" />
+    <EmbeddedResource Include="assets\studio-small-09.ibl.gz" LogicalName="CadSketch.studio-small-09.ibl.gz" />
+    <EmbeddedResource Include="assets\kloofendal-daylight.ibl.gz" LogicalName="CadSketch.kloofendal-daylight.ibl.gz" />
+    <EmbeddedResource Include="assets\kloofendal-background.jpg" LogicalName="CadSketch.kloofendal-background.jpg" />
+    <EmbeddedResource Include="assets\oak_wood_planks-*.jpg;assets\oak_wood_planks-*.png" LogicalName="CadSketch.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="assets\slate_floor-*.jpg;assets\slate_floor-*.png" LogicalName="CadSketch.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="assets\rock_face_03-*.jpg;assets\rock_face_03-*.png" LogicalName="CadSketch.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="assets\marble_01-*.jpg;assets\marble_01-*.png" LogicalName="CadSketch.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="assets\concrete_floor_02-*.jpg;assets\concrete_floor_02-*.png" LogicalName="CadSketch.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="assets\terrazzo_tiles-*.jpg;assets\terrazzo_tiles-*.png" LogicalName="CadSketch.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="assets\american_walnut_veneer-*.jpg;assets\american_walnut_veneer-*.png" LogicalName="CadSketch.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="assets\herringbone_parquet-*.jpg;assets\herringbone_parquet-*.png" LogicalName="CadSketch.%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="ScannedMaterial.cs" />
+    <Compile Include="Geometry.cs" />
+    <Compile Include="HalfEdgeTopology.cs" />
+    <Compile Include="GpuGeometryCompute.cs" />
+    <Compile Include="UnifiedSceneBuffers.cs" />
+    <Compile Include="Dx12RayTracingEngine.cs" />
+    <Compile Include="OpenCascadeBridge.cs" />
+    <Compile Include="SecurityAndStability.cs" />
+    <Compile Include="SceneBvh.cs" />
+    <Compile Include="ComputeScheduler.cs" />
+    <Compile Include="SoaGeometryBuffer.cs" />
+    <Compile Include="GpuPathTracer.cs" />
+    <Compile Include="PerformanceMonitorWindow.cs" />
+    <Compile Include="UvMappingEngine.cs" />
+    <Compile Include="TransactionSystem.cs" />
+    <Compile Include="DirectModelingAndConstraints.cs" />
+    <Compile Include="SectionAndQuadViewport.cs" />
+    <Compile Include="DocumentationSheets.cs" />
+    <Compile Include="McpAndValidation.cs" />
+    <Compile Include="MasterSuiteUI.cs" />
+    <Compile Include="PhotographicLighting.cs" />
+    <Compile Include="GpuLightingProbe.cs" />
+    <Compile Include="SurfaceMapData.cs" />
+    <Compile Include="GpuMaterialAtlas.cs" />
+    <Compile Include="ReferenceUpgrades.cs" />
+    <Compile Include="SceneGraph.cs" />
+    <Compile Include="ModifierStack.cs" />
+    <Compile Include="ParametricCore.cs" />
+    <Compile Include="BimArchitecture.cs" />
+    <Compile Include="AssetAndFormatIO.cs" />
+    <Compile Include="PluginSystem.cs" />
+    <Compile Include="AiDesignAssistant.cs" />
+    <Compile Include="AiAgentBridge.cs" />
+    <Compile Include="ProPillarsUI.cs" />
+    <Compile Include="ExtrusionLimits.cs" />
+    <Compile Include="ExtrusionKernel.cs" />
+    <Compile Include="UnitsAndPrint.cs" />
+    <Compile Include="AdvancedGeometry.cs" />
+    <Compile Include="SolidCraftModeling.cs" />
+    <Compile Include="ModelIO.cs" />
+    <Compile Include="MaterialModelIO.cs" />
+    <Compile Include="TileMaterials.cs" />
+    <Compile Include="NaturalMaterials.cs" />
+    <Compile Include="MaterialProfiles.cs" />
+    <Compile Include="GrassMaterial.cs" />
+    <Compile Include="PreviewLighting.cs" />
+    <Compile Include="RenderGeometry.cs" />
+    <Compile Include="Visuals.cs" />
+    <Compile Include="Renderer.cs" />
+    <Compile Include="D3D11PbrEngine.cs" />
+    <Compile Include="GpuRenderer.cs" />
+    <Compile Include="MeshExport.cs" />
+    <Compile Include="ObjMaterialExport.cs" />
+    <Compile Include="OutputWindow.cs" />
+    <Compile Include="ToolGraphics.cs" />
+    <Compile Include="Interaction.cs" />
+    <Compile Include="AdvancedInteraction.cs" />
+    <Compile Include="Workspace.cs" />
+    <Compile Include="ProWorkflows.cs" />
+    <Compile Include="TextAndNotes.cs" />
+    <Compile Include="ResponsiveViewport.cs" />
+    <Compile Include="Selection.cs" />
+    <Compile Include="Snapping.cs" />
+    <Compile Include="FaceSubdivision.cs" />
+    <Compile Include="SolidBoolean.cs" />
+    <Compile Include="BlenderTools.cs" />
+    <Compile Include="AutoSave.cs" />
+    <Compile Include="ShellKernel.cs" />
+    <Compile Include="SlicerEngine.cs" />
+    <Compile Include="SlicerWindow.cs" />
+    <Compile Include="ProfessionalShell.cs" />
+    <Compile Include="Branding.cs" />
+    <Compile Include="ProCommands.cs" />
+    <Compile Include="CommandDialogs.cs" />
+    <Compile Include="CadSketch.cs" />
+  </ItemGroup>
+</Project>

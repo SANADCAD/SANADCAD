@@ -1,0 +1,10 @@
+# CadSketch materials and texture maps
+newmtl material_0
+Ka 0.1 0.1 0.1
+Kd 0.74509803921568629 0.803921568627451 0.83921568627450982
+Ks 0.12 0.12 0.12
+Ns 39.32231404958678
+d 1
+Ni 1
+illum 2
+

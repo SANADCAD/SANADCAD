@@ -1,0 +1,40 @@
+# .NET / Visual Studio build outputs
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.tmp
+*.bak
+*.log
+
+# Compiled binaries & archives (attach SANADCAD.exe to GitHub Releases)
+*.exe
+*.dll
+*.pdb
+*.zip
+
+# Secrets, keys & local environment configs (NEVER commit)
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+*.publishsettings
+*credentials*
+*secret*
+
+# Runtime, local bridge & verification outputs
+validation-output/
+validation/benchmark-report.txt
+validation/verify-latest-report.txt
+ai-bridge/
+verification-roundtrip.dxf
+Reference projects/
+
+# OS & Editor clutter
+Thumbs.db
+.DS_Store
+Desktop.ini

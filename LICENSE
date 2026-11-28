@@ -1,0 +1,21 @@
+PROPOSED LICENSE — GNU AFFERO GENERAL PUBLIC LICENSE v3.0 (AGPL-3.0)
+====================================================================
+
+STATUS: DRAFT / PENDING FINAL PROJECT OWNER APPROVAL
+Do NOT publish this repository publicly until the project owner approves
+the final license terms and replaces/appends the official FSF AGPL-3.0
+text from: https://www.gnu.org/licenses/agpl-3.0.txt
+
+Proposed License: GNU Affero General Public License, Version 3 (AGPL-3.0-or-later)
+Project Name:     SANAD CAD (formerly CadSketch Studio)
+Copyright (C)     2026 SANAD CAD Project Owner & Contributors
+
+Compatibility Summary:
+- Application & Engine Source Code (C# / HLSL): Original project code; compatible with AGPL-3.0.
+- .NET 8 Runtime / SDK (Microsoft): MIT License (AGPL-3.0 compatible).
+- Poly Haven 1K PBR Textures & HDRI Maps: CC0 1.0 Public Domain (AGPL-3.0 compatible).
+- Windows Direct3D 11 / 12 & DXGI System APIs: Standard OS runtime ABI invocation.
+- Optional External SDKs (not bundled): Open CASCADE (LGPL-2.1-only with OCCT exception),
+  ODA File Converter (proprietary external tool), Cycles (Apache-2.0).
+
+See THIRD_PARTY_NOTICES.md for full attribution and dependency compatibility details.
