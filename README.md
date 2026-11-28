@@ -4,9 +4,24 @@
   <img src="assets/sanadcad_icon.png" alt="SANAD CAD Icon" width="140" />
 </p>
 
+<p align="center">
+  <a href="https://github.com/SANADCAD/SANADCAD/releases/latest">
+    <img src="https://img.shields.io/badge/Download_SANAD_CAD-v2.5.0_(Windows_x64)-0078D4?style=for-the-badge&logo=windows" alt="Download SANAD CAD v2.5.0" />
+  </a>
+  <a href="https://github.com/SANADCAD/SANADCAD/actions">
+    <img src="https://img.shields.io/github/actions/workflow/status/SANADCAD/SANADCAD/ci-build-test.yml?style=for-the-badge&label=CI%20Build" alt="CI Build" />
+  </a>
+</p>
+
 **SANAD CAD** *(formerly CadSketch Studio)* is a high-performance Windows 3D CAD, BIM, Parametric Modeling, and Direct3D 11/12 GPU PBR & Path Tracing application built on **.NET 8 LTS (C# 12 + AVX2 SIMD)** and **HLSL Shader Model 5.0**.
 
 > **License Status:** Prepared under the proposed **AGPL-3.0** license ([LICENSE](./LICENSE)) pending final project owner sign-off. Do not distribute as final until approved by the project owner.
+
+## Screenshots & GPU Renders
+
+| Modeling Viewport | Architectural GPU PBR Render | Product Path-Traced Study |
+|---|---|---|
+| ![SANAD CAD Viewport](examples/studio-interface.png) | ![Architecture Render](examples/architecture-render.png) | ![Product Studio Render](pro-examples/product-studio-render.png) |
 
 ---
 
