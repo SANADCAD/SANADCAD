@@ -1,11 +1,11 @@
-# SANAD CAD — Open-Source 3D CAD, BIM & GPU PBR Studio
+# SANAD CAD · سند كاد — Open-Source 3D CAD, BIM & GPU PBR Studio
 
 <p align="center">
   <img src="assets/sanadcad_icon.png" alt="SANAD CAD Icon" width="140" />
 </p>
 
 <p align="center">
-  <strong>ENGINEERING WITHOUT LIMITS · سند كاد</strong>
+  <strong>ENGINEERING WITHOUT LIMITS · هندسة بلا حدود</strong>
 </p>
 
 <p align="center">
@@ -26,97 +26,109 @@
   </a>
 </p>
 
-**SANAD CAD** *(formerly CadSketch Studio)* is a high-performance Windows 3D CAD, BIM, Parametric Modeling, and Direct3D 11/12 GPU PBR & Path Tracing application built on **.NET 8 LTS (C# 12 + AVX2 SIMD)** and **HLSL Shader Model 5.0** — licensed under **GNU AGPL-3.0**.
+---
 
-## Help Us Build SANAD CAD
+## About SANAD CAD · ما هو مشروع سند كاد؟
 
-We invite **volunteer engineers, C#/.NET developers, HLSL/DirectX 12 & WebGPU programmers, CAD/BIM specialists, UI/UX designers, and technical writers** worldwide to join us in building a truly open-source, high-performance engineering platform!
+**English:** **SANAD CAD** *(formerly CadSketch Studio)* is a high-performance, open-source **3D CAD, BIM, Parametric Modeling, GPU Compute, and Physically Based Rendering (PBR / Path Tracing)** platform for Windows, built on **.NET 8 LTS (C# 12 + AVX2 SIMD)** and **Direct3D 11 / 12 + HLSL Shader Model 5.0**. It combines the intuitive direct-modeling speed of SketchUp, the drafting precision of AutoCAD, procedural node workflows inspired by Blender/Grasshopper, BIM intelligence, and an AI-native HTTP/MCP bridge inside a single self-contained native application.
 
-- **Start Here:** Browse [`good first issue`](https://github.com/SANADCAD/SANADCAD/issues?q=is%3Aopen+label%3A%22good+first+issue%22) or [`help wanted`](https://github.com/SANADCAD/SANADCAD/issues?q=is%3Aopen+label%3A%22help+wanted%22) tasks.
-- **Workflow:** Read [CONTRIBUTING.md](./CONTRIBUTING.md) (`Fork → Clone → Build → Branch → Test → PR`) and [PLUGINS_GUIDE.md](./PLUGINS_GUIDE.md).
-- **ساهم معنا في بناء SANAD CAD:** نرحب بجميع المطورين والمهندسين المتطوعين من كل أنحاء العالم للمساهمة في تطوير محركات الهندسة، الـ BIM، كرت الشاشة (`Direct3D 12 / DXR / WebGPU`)، الذكاء الاصطناعي، والاختبارات. راجع [دليل المساهمة](./CONTRIBUTING.md) والمهام المفتوحة للبدء!
+**العربية:** **سند كاد (SANAD CAD)** هو منصة هندسية احترافية مفتوحة المصدر للرسم والتصميم الهندسي ثلاثي الأبعاد (**CAD**)، ونمذجة معلومات المباني (**BIM**)، والنمذجة البارامترية والإجرائية، والرندر الفيزيائي الفوري وتتبع الأشعة على كرت الشاشة (**Direct3D 11 / 12 + HLSL**) على نظام ويندوز باستخدام **.NET 8 LTS**. يجمع البرنامج في ملف تنفيذي واحد خفيف وسريع بين:
+- سهولة النمذجة المباشرة والسحب والدفع،
+- دقة الرسم الهندسي والمعماري وجداول الكميات،
+- قوة المعالجة المتوازية على كرت الشاشة (**GPU-First Compute**)،
+- وبروتوكول ذكاء اصطناعي مدمج (**AI Bridge & MCP**) للرسم والأتمتة الفورية.
 
 ---
 
-## Screenshots & GPU Renders
+## Help Us Build SANAD CAD · ساهم معنا في بناء سند كاد
 
-| Modeling Viewport | Architectural GPU PBR Render | Product Path-Traced Study |
+We invite **volunteer engineers, C#/.NET developers, HLSL/DirectX 12 & WebGPU programmers, CAD/BIM specialists, UI/UX designers, and technical writers** worldwide to help shape the future of open-source engineering software!
+
+- **Start Here / ابدأ من هنا:** Browse [`good first issue`](https://github.com/SANADCAD/SANADCAD/issues?q=is%3Aopen+label%3A%22good+first+issue%22) or [`help wanted`](https://github.com/SANADCAD/SANADCAD/issues?q=is%3Aopen+label%3A%22help+wanted%22).
+- **Contribution Guide / دليل المساهمة:** Read [CONTRIBUTING.md](./CONTRIBUTING.md) (`Fork → Clone → Build → Branch → Test → PR`) and [PLUGINS_GUIDE.md](./PLUGINS_GUIDE.md).
+- **نرحب بجميع المطورين والمهندسين المتطوعين من كل أنحاء العالم** للمساهمة في محركات الهندسة (`B-Rep / OCCT`)، الـ `BIM`، كرت الشاشة (`DXR / WebGPU`)، واجهات العقد (`Node Editor`)، والاختبارات والتوثيق.
+
+---
+
+## Screenshots & GPU Renders · لقطات حقيقية من الواجهة والرندر
+
+| Modeling Viewport · نافذة النمذجة | Architectural GPU PBR Render · رندر معماري | Product Path-Traced Study · دراسة خامات |
 | :---: | :---: | :---: |
 | <img src="examples/studio-interface.png" alt="SANAD CAD Viewport" width="280" /> | <img src="examples/architecture-render.png" alt="Architecture Render" width="280" /> | <img src="pro-examples/product-studio-render.png" alt="Product Studio Render" width="280" /> |
 
 ---
 
-## المميزات الرئيسية (العربية)
+## Why SANAD CAD? Competitive Edge & Measured Performance · المزايا والتنافسية
 
-- **نمذجة هندسية مباشرة ومعمارية (CAD / BIM):**
-  - رسم ثنائي وثلاثي الأبعاد (`Line`, `Rectangle`, `Circle`, `Arc`, `Bezier`, `Spline`, `Text3D`) مع نظام التقاط واستنتاج دقيق (`Snapping & Inference`).
-  - بثق ثنائي الاتجاه (`Bidirectional Push/Pull`) مع دعم البثق المائل عبر `Shift + Push/Pull`، وعمليات المجسمات الصلبة (`SolidBoolean`, `Fillet`, `Chamfer`, `Shell`, `Loft`, `Sweep`).
-  - عناصر **BIM** ذكية (`Walls`, `Slabs`, `Stairs`, `Roofs`, `Columns`, `Beams`, `CurtainWalls`, `Railings`, `Levels`)، جداول حصر الكميات (`CSV`)، وربط المشاريع الخارجية (`XREF`)، ولوحات تنفيذية (`PDF / SVG`).
-  - **الاحتفاظ بالجلسة (`Session Persistence`)** وقائمة **`File → Open Recent`** وبيئات العمل (`2D CAD`, `3D Modeling`, `BIM Architecture`, `GPU Render Studio`).
-  - **توافق كامل** مع جميع ملفات `.cadsketch` السابقة (الإصدارات `1–5`).
-- **محرك GPU Compute والرندر الفيزيائي:**
-  - حسابات هندسية متوازية على كرت الشاشة (`CSTransformVertices`, `CSBatchDistances`, `CSBatchRayPick`, `CSBroadPhaseClash` بتعقيد ذاكرة `O(N+K)`).
-  - رندر حي فوري (`Direct3D 11 PBR`: ظلال `4096 PCSS`, `SSR`, `SSAO`, انكسار الماء والزجاج، `ACES Tone Mapping`).
-  - تتبع مسارات ضوئية (`GPU Monte Carlo Path Tracer`) مع `BVH`، `Adaptive Sampling`، `Denoising`، وفحص قدرات **DirectX 12 DXR** (`Tier 1.1`).
-- **الذكاء الاصطناعي والأتمتة (`AI Bridge & MCP`):**
-  - خادم محلي آمن على `http://127.0.0.1:18765` (`/state`, `/draw`, `/mcp`, `/render.png`) ومجلد أوامر حي `ai-bridge/inbox/`.
+### 1. Where SANAD CAD Stands Against Industry Tools · موقع البرنامج مقارنةً بالبرامج الهندسية
+| Capability · الميزة | SANAD CAD (`v2.5.1`) | Typical Free/OSS Alternatives | Notes · ملاحظات صادقة |
+|---|---|---|---|
+| **Single-File Zero-Setup Binary** | **Yes** (`~83 MB` self-contained `SANADCAD.exe`) | Usually heavy installers + Python/DLLs | يشتغل مباشرة بدون تثبيت معقد |
+| **Slope-Preserving Extrusion (`Shift + Push/Pull`)** | **Yes** (Live 3D preview + watertight check) | Often axis-locked or manual vertex edit | بثق الأسطح المائلة مع الحفاظ على زاوية الميل |
+| **GPU-First Compute Geometry (`cs_5_0`)** | **Yes** (`Transform`, `RayPick`, `O(N+K)` `Clash`) | CPU-only in most lightweight CAD tools | نقل الحسابات الثقيلة لكرت الشاشة تلقائياً |
+| **Built-In GPU PBR + Monte Carlo Path Tracer** | **Yes** (`4096 PCSS`, `SSR`, `SSAO`, `MIS`, `Denoise`) | Requires external plugins or separate apps | رندر حي وتتبع مسارات مدمج داخل نفس النافذة |
+| **AI-Native HTTP & MCP Engineering Bridge** | **Yes** (`127.0.0.1:18765`, token-protected file ops) | Rare or third-party scripts | تكامل أصلي مع وكلاء الذكاء الاصطناعي والـ MCP |
+| **Native External SDKs (`OCCT`, `ODA DWG`, `Cycles`)** | **Runtime Probe + Internal Fallback** | Full native SDKs when bundled | غير مدمجة افتراضياً؛ يعمل المحرك الداخلي كبديل موثق |
 
----
-
-## Key Features (English)
-
-- **CAD / BIM & Parametric Modeling:** Direct modeling, bidirectional & slope-preserving `Shift + Push/Pull`, `HalfEdgeTopology` healing, `SolidBoolean`, `GeometryNodeGraph`, `MaterialNode` graphs, `BIM Families`, `XREF` linking, and `PDF/SVG` construction sheets.
-- **GPU-First Compute & Rendering:** D3D11 Compute Shaders (`cs_5_0`), `UnifiedSceneBufferCache`, `InstancedPrototypeGroup`, `VramMemoryManager` (LRU Out-of-Core), Hardware GPU Timestamp benchmarks, live Direct3D 11 PBR viewport, and GPU Monte Carlo Path Tracing.
-- **File Exchange:** Native `.cadsketch` (`v1–v5`), `STEP AP214`, `IFC`, `GLB/glTF`, `USDA`, `DAE (COLLADA)`, `OBJ+MTL`, `STL`, `3MF`, `DXF (ASCII)`, `PDF`, `SVG`.
+### 2. Measured Hardware Benchmarks · قياسات أداء حقيقية مقاسة
+Measured on **NVIDIA GeForce RTX 3090 (23.8 GB VRAM)** & **8-Thread CPU** ([benchmark-report.txt](./validation/benchmark-report.txt) / `PerformanceMonitorWindow`):
+- **1,000,000-Vertex Transform:** CPU Sequential `10.25 ms` | CPU Multi-Core AVX2 `2.51 ms` | **GPU Hardware Kernel (Timestamp): `0.053 ms`** (`Upload: 9.85 ms`, `Readback: 4.25 ms`, `MaxErr: 0.00001`).
+- **500-Object Studio Scene Responsiveness:** Add rectangle `~5.9–7.8 ms` | Push/Pull `~1.9–2.7 ms` | Hover `~0.8–1.4 ms/frame` | Orbit `~0.06 ms/frame`.
 
 ---
 
-## Quick Start (Build & Run)
+## Capabilities at a Glance · القدرات والمحركات بالتفصيل
 
-- **Requirements:** Windows 10/11 (x64), [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0), Direct3D 11 GPU (Direct3D 12 / DXR optional).
-- **Build:**
+| Domain · المجال | English Summary | الملخص بالعربية |
+|---|---|---|
+| **CAD & Direct Modeling** | 2D/3D sketching, `HalfEdgeTopology` healing, Bidirectional & Slope-Preserving `Shift + Push/Pull`, `SolidBoolean`, `Fillet`, `Chamfer`, `Shell`, `Loft`, `Sweep` | رسم ثنائي وثلاثي الأبعاد، إصلاح الطوبولوجيا، بثق ثنائي الاتجاه ومائل، عمليات بوليان وتنعيم وحفر وتفريغ |
+| **BIM & Documentation** | `Walls`, `Slabs`, `Stairs`, `Roofs`, `Columns`, `Beams`, `CurtainWalls`, `Railings`, `Levels`, `XREF` linked projects, CSV Quantity Takeoff, 2D Vector `PDF`/`SVG` Sheets | عناصر معمارية وإنشائية ذكية، ربط مشاريع خارجية `XREF`، حصر كميات `CSV`، ولوحات تنفيذية `PDF`/`SVG` |
+| **GPU Compute & Memory** | Direct3D 11 `cs_5_0` (`Transform`, `Distances`, `RayPick`, `O(N+K)` `BroadPhaseClash`), `SoaPointCloud` (AVX2 + Floating Origin), `InstancedPrototypeGroup`, `VramMemoryManager` (LRU), D3D12 `DXR Tier 1.1` probe | حسابات متوازية على كرت الشاشة، تخزين SoA، تكرار مرجعي للمكونات، إدارة ذكية للـ VRAM، وفحص DXR |
+| **PBR & Path Tracing** | Live Direct3D 11 PBR (`4096 PCSS` Shadows, `SSR`, `SSAO`, Beer-Lambert Water, `ACES`), Persistent GPU Monte Carlo Path Tracer (`BVH`, `MIS`, `Adaptive Sampling`, `Denoise`, `AOVs`) | عرض فيزيائي حي بظلال ناعمة وانعكاسات وانكسار ماء وزجاج، مع متتبع أشعة مونت كارلو وتقليل تشويش |
+| **Procedural & AI/MCP** | `GeometryNodeGraph`, `MaterialNode`, `ModifierStack`, Local HTTP AI Bridge (`127.0.0.1:18765`), `MCP` stdio/HTTP server, Session Persistence & `Open Recent` | عقد هندسة وخامات ومعدّلات غير مدمرة، جسر ذكاء اصطناعي محلي مؤمّن بتوكن، وحفظ تلقائي للجلسة وآخر الملفات |
+| **File Exchange** | `.cadsketch` (`v1–v5`), `STEP AP214`, `IFC`, `GLB/glTF`, `USDA`, `DAE (COLLADA)`, `OBJ+MTL`, `STL`, `3MF`, `DXF (ASCII)`, `PDF`, `SVG` | توافق كامل مع مشاريع `.cadsketch` القديمة وتبادل معياري مع برامج الهندسة والرندر والطباعة 3D |
+
+---
+
+## Quick Start (Build & Run) · البناء والتشغيل السريع
+
+- **Requirements / المتطلبات:** Windows 10/11 (x64), [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0), Direct3D 11 GPU (`Direct3D 12 / DXR` optional).
+- **Build / البناء:**
   ```powershell
   powershell -NoProfile -ExecutionPolicy Bypass -File .\build.ps1
   ```
-- **Verify:**
+- **Verify / تشغيل الاختبارات:**
   ```powershell
   powershell -NoProfile -ExecutionPolicy Bypass -File .\verify.ps1
   powershell -NoProfile -ExecutionPolicy Bypass -File .\verify-gpu-studio.ps1 -AssemblyName SANADCAD.exe
   ```
 
-## Documentation
-- [USER_GUIDE.md](./USER_GUIDE.md) — **Beginner's Quick Start Guide (Arabic & English)**
-- [BUILDING.md](./BUILDING.md) — Clean-repo build & developer setup guide
-- [ARCHITECTURE.md](./ARCHITECTURE.md) — Modular engine architecture (Geometry, GPU, PBR, BIM, AI/MCP)
-- [DEVELOPMENT_COMPLETION_MATRIX.md](./DEVELOPMENT_COMPLETION_MATRIX.md) — Honest feature status (`VERIFIED` / `TESTED` / `PARTIAL` / `BLOCKED`)
-- [ROADMAP.md](./ROADMAP.md) — Actionable community development tasks
-- [CONTRIBUTING.md](./CONTRIBUTING.md) · [CONTRIBUTORS.md](./CONTRIBUTORS.md) · [PLUGINS_GUIDE.md](./PLUGINS_GUIDE.md) · [SECURITY.md](./SECURITY.md) · [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md) · [CHANGELOG.md](./CHANGELOG.md) · [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md)
+---
 
-## Contributors
+## Documentation · خريطة التوثيق
 
-SANAD CAD is built by an open-source community under **AGPL-3.0**. Every merged contributor is recognized in [CONTRIBUTORS.md](./CONTRIBUTORS.md) and in our release notes. Want to see your name there? Pick an open task in [Issues](https://github.com/SANADCAD/SANADCAD/issues) and open a Pull Request!
+- [USER_GUIDE.md](./USER_GUIDE.md) — **Beginner's Quick Start Guide (Arabic & English) · دليل المبتدئين**
+- [BUILDING.md](./BUILDING.md) — **Developer Build & Run Guide · دليل البناء للمطورين**
+- [ARCHITECTURE.md](./ARCHITECTURE.md) — **Modular Engine Architecture · التوثيق المعماري للمحركات**
+- [DEVELOPMENT_COMPLETION_MATRIX.md](./DEVELOPMENT_COMPLETION_MATRIX.md) — **Honest Feature Matrix · مصفوفة اكتمال الميزات**
+- [ROADMAP.md](./ROADMAP.md) — **Actionable Development Roadmap · خارطة التطوير**
+- [PLUGINS_GUIDE.md](./PLUGINS_GUIDE.md) — **Plugins & Extensions Guide · دليل الإضافات**
+- [CONTRIBUTING.md](./CONTRIBUTING.md) · [CONTRIBUTORS.md](./CONTRIBUTORS.md) · [SECURITY.md](./SECURITY.md) · [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md) · [CHANGELOG.md](./CHANGELOG.md) · [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md)
 
 ---
 
-## Capabilities at a Glance
+## Contributors · المساهمون
 
-| Domain | Implemented Engines & Capabilities |
-|---|---|
-| **CAD & Direct Modeling** | 2D/3D sketching, `HalfEdgeTopology` healing, Bidirectional & Slope-Preserving `Shift + Push/Pull`, `SolidBoolean`, `Fillet`, `Chamfer`, `Shell`, `Loft`, `Sweep` |
-| **BIM & Documentation** | `Walls`, `Slabs`, `Stairs`, `Roofs`, `Columns`, `Beams`, `CurtainWalls`, `Railings`, `Levels`, `XREF` linked projects, CSV Quantity Takeoff, 2D Vector `PDF`/`SVG` Sheets |
-| **GPU Compute & Memory** | Direct3D 11 `cs_5_0` (`Transform`, `Distances`, `RayPick`, `O(N+K)` `BroadPhaseClash`), `SoaPointCloud` (AVX2 + Floating Origin), `InstancedPrototypeGroup`, `VramMemoryManager` (LRU), D3D12 `DXR Tier 1.1` probe |
-| **PBR & Path Tracing** | Live Direct3D 11 PBR (`4096 PCSS` Shadows, `SSR`, `SSAO`, Beer-Lambert Water, `ACES`), Persistent GPU Monte Carlo Path Tracer (`BVH`, `MIS`, `Adaptive Sampling`, `Denoise`, `AOVs`) |
-| **Procedural & AI/MCP** | `GeometryNodeGraph`, `MaterialNode`, `ModifierStack`, Local HTTP AI Bridge (`127.0.0.1:18765`), `MCP` stdio/HTTP server, Session Persistence & `Open Recent` |
-| **File Exchange** | `.cadsketch` (`v1–v5`), `STEP AP214`, `IFC`, `GLB/glTF`, `USDA`, `DAE (COLLADA)`, `OBJ+MTL`, `STL`, `3MF`, `DXF (ASCII)`, `PDF`, `SVG` |
+SANAD CAD is built by an open-source community under **GNU AGPL-3.0**. Every merged contributor is recognized in [CONTRIBUTORS.md](./CONTRIBUTORS.md) and in our release notes. Want to see your name there? Pick an open task in [Issues](https://github.com/SANADCAD/SANADCAD/issues) and open a Pull Request!
+
+يُبنى **سند كاد** بجهود مجتمع المصادر المفتوحة تحت رخصة **AGPL-3.0**. يُوثَّق اسم كل مساهم تُدمج إضافاته في [CONTRIBUTORS.md](./CONTRIBUTORS.md) وفي ملاحظات الإصدارات.
 
 ---
 
-## الدعم والتحديثات والتواصل (Contact, Updates & Support)
+## Contact, Updates & Support · الدعم والتحديثات والتواصل
 
-نرحب بجميع المطورين والمهندسين والمهتمين للمساهمة أو متابعة التحديثات أو تقديم الدعم لتطوير **SANAD CAD**:
-
-- **البريد الرسمي للمشروع (Project Email):** `sanadcad@gmail.com`
-- **مناقشات المجتمع والأفكار والشراكات:** [GitHub Discussions](https://github.com/SANADCAD/SANADCAD/discussions)
-- **الإبلاغ عن الأخطاء أو المساهمة البرمجية:** [GitHub Issues](https://github.com/SANADCAD/SANADCAD/issues) (ابدأ بمهام `good first issue`)
-- **الإبلاغ الخاص عن الثغرات الأمنية:** [GitHub Security Advisories](https://github.com/SANADCAD/SANADCAD/security/advisories/new)
-- **متابعة الإصدارات والتحديثات:** اضغط **Watch → Releases** أعلى الصفحة ليصلك إشعار فوري عند صدور أي نسخة جديدة.
+- **Project Email / البريد الرسمي للمشروع:** `sanadcad@gmail.com`
+- **Community, Ideas & Partnerships / المناقشات والشراكات:** [GitHub Discussions](https://github.com/SANADCAD/SANADCAD/discussions)
+- **Bug Reports & Tasks / المهام والأخطاء:** [GitHub Issues](https://github.com/SANADCAD/SANADCAD/issues)
+- **Security Disclosures / الإبلاغ الأمني الخاص:** [GitHub Security Advisories](https://github.com/SANADCAD/SANADCAD/security/advisories/new)
+- **Release Alerts / متابعة التحديثات:** Click **Watch → Releases** at the top of the repository.
