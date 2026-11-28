@@ -37,7 +37,7 @@ jobs:
           Write-Host "Build & HLSL Shader compilation succeeded."
 
       - name: Upload Built Binary Artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: sanad-cad-win-x64
           path: SANADCAD.exe
