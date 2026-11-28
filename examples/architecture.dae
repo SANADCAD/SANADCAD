@@ -1,0 +1,1233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<COLLADA version="1.4.1" xmlns="http://www.collada.org/2005/11/COLLADASchema">
+  <asset>
+    <contributor>
+      <authoring_tool>CadSketch 3D</authoring_tool>
+    </contributor>
+    <created>2026-11-27T05:48:56Z</created>
+    <modified>2026-11-27T05:48:56Z</modified>
+    <unit name="millimeter" meter="0.001" />
+    <up_axis>Z_UP</up_axis>
+  </asset>
+  <library_images>
+    <image id="image_0">
+      <init_from>architecture_assets/material_0.png</init_from>
+    </image>
+    <image id="image_2">
+      <init_from>architecture_assets/material_2.png</init_from>
+    </image>
+    <image id="image_3">
+      <init_from>architecture_assets/material_3.png</init_from>
+    </image>
+    <image id="image_4">
+      <init_from>architecture_assets/material_4.png</init_from>
+    </image>
+    <image id="image_5">
+      <init_from>architecture_assets/material_5.png</init_from>
+    </image>
+    <image id="image_6">
+      <init_from>architecture_assets/material_6.png</init_from>
+    </image>
+    <image id="image_8">
+      <init_from>architecture_assets/material_8.png</init_from>
+    </image>
+    <image id="image_9">
+      <init_from>architecture_assets/material_9.png</init_from>
+    </image>
+    <image id="image_10">
+      <init_from>architecture_assets/material_10.png</init_from>
+    </image>
+    <image id="image_11">
+      <init_from>architecture_assets/material_11.png</init_from>
+    </image>
+  </library_images>
+  <library_effects>
+    <effect id="effect_0">
+      <profile_COMMON>
+        <newparam sid="surface_0">
+          <surface type="2D">
+            <init_from>image_0</init_from>
+          </surface>
+        </newparam>
+        <newparam sid="sampler_0">
+          <sampler2D>
+            <source>surface_0</source>
+            <wrap_s>WRAP</wrap_s>
+            <wrap_t>WRAP</wrap_t>
+          </sampler2D>
+        </newparam>
+        <technique sid="common">
+          <phong>
+            <emission>
+              <color>0 0 0 1</color>
+            </emission>
+            <ambient>
+              <color>0.1 0.1 0.1 1</color>
+            </ambient>
+            <diffuse>
+              <texture texture="sampler_0" texcoord="UVSET0" />
+            </diffuse>
+            <specular>
+              <color>0.12 0.12 0.12 1</color>
+            </specular>
+            <shininess>
+              <float>40</float>
+            </shininess>
+            <transparent opaque="A_ONE">
+              <color>1 1 1 1</color>
+            </transparent>
+            <transparency>
+              <float>1</float>
+            </transparency>
+            <index_of_refraction>
+              <float>1</float>
+            </index_of_refraction>
+          </phong>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="effect_1">
+      <profile_COMMON>
+        <technique sid="common">
+          <phong>
+            <emission>
+              <color>0 0 0 1</color>
+            </emission>
+            <ambient>
+              <color>0.1 0.1 0.1 1</color>
+            </ambient>
+            <diffuse>
+              <color>0.89411764705882357 0.8666666666666667 0.788235294117647 1</color>
+            </diffuse>
+            <specular>
+              <color>0.12 0.12 0.12 1</color>
+            </specular>
+            <shininess>
+              <float>40</float>
+            </shininess>
+            <transparent opaque="A_ONE">
+              <color>1 1 1 1</color>
+            </transparent>
+            <transparency>
+              <float>1</float>
+            </transparency>
+            <index_of_refraction>
+              <float>1</float>
+            </index_of_refraction>
+          </phong>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="effect_2">
+      <profile_COMMON>
+        <newparam sid="surface_2">
+          <surface type="2D">
+            <init_from>image_2</init_from>
+          </surface>
+        </newparam>
+        <newparam sid="sampler_2">
+          <sampler2D>
+            <source>surface_2</source>
+            <wrap_s>WRAP</wrap_s>
+            <wrap_t>WRAP</wrap_t>
+          </sampler2D>
+        </newparam>
+        <technique sid="common">
+          <phong>
+            <emission>
+              <color>0 0 0 1</color>
+            </emission>
+            <ambient>
+              <color>0.1 0.1 0.1 1</color>
+            </ambient>
+            <diffuse>
+              <texture texture="sampler_2" texcoord="UVSET0" />
+            </diffuse>
+            <specular>
+              <color>0.12 0.12 0.12 1</color>
+            </specular>
+            <shininess>
+              <float>40</float>
+            </shininess>
+            <transparent opaque="A_ONE">
+              <color>1 1 1 1</color>
+            </transparent>
+            <transparency>
+              <float>1</float>
+            </transparency>
+            <index_of_refraction>
+              <float>1</float>
+            </index_of_refraction>
+          </phong>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="effect_3">
+      <profile_COMMON>
+        <newparam sid="surface_3">
+          <surface type="2D">
+            <init_from>image_3</init_from>
+          </surface>
+        </newparam>
+        <newparam sid="sampler_3">
+          <sampler2D>
+            <source>surface_3</source>
+            <wrap_s>WRAP</wrap_s>
+            <wrap_t>WRAP</wrap_t>
+          </sampler2D>
+        </newparam>
+        <technique sid="common">
+          <phong>
+            <emission>
+              <color>0 0 0 1</color>
+            </emission>
+            <ambient>
+              <color>0.1 0.1 0.1 1</color>
+            </ambient>
+            <diffuse>
+              <texture texture="sampler_3" texcoord="UVSET0" />
+            </diffuse>
+            <specular>
+              <color>0.12 0.12 0.12 1</color>
+            </specular>
+            <shininess>
+              <float>40</float>
+            </shininess>
+            <transparent opaque="A_ONE">
+              <color>1 1 1 1</color>
+            </transparent>
+            <transparency>
+              <float>1</float>
+            </transparency>
+            <index_of_refraction>
+              <float>1</float>
+            </index_of_refraction>
+          </phong>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="effect_4">
+      <profile_COMMON>
+        <newparam sid="surface_4">
+          <surface type="2D">
+            <init_from>image_4</init_from>
+          </surface>
+        </newparam>
+        <newparam sid="sampler_4">
+          <sampler2D>
+            <source>surface_4</source>
+            <wrap_s>WRAP</wrap_s>
+            <wrap_t>WRAP</wrap_t>
+          </sampler2D>
+        </newparam>
+        <technique sid="common">
+          <phong>
+            <emission>
+              <color>0 0 0 1</color>
+            </emission>
+            <ambient>
+              <color>0.1 0.1 0.1 1</color>
+            </ambient>
+            <diffuse>
+              <texture texture="sampler_4" texcoord="UVSET0" />
+            </diffuse>
+            <specular>
+              <color>0.65 0.65 0.65 1</color>
+            </specular>
+            <shininess>
+              <float>180</float>
+            </shininess>
+            <transparent opaque="A_ONE">
+              <color>1 1 1 1</color>
+            </transparent>
+            <transparency>
+              <float>1</float>
+            </transparency>
+            <index_of_refraction>
+              <float>1</float>
+            </index_of_refraction>
+          </phong>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="effect_5">
+      <profile_COMMON>
+        <newparam sid="surface_5">
+          <surface type="2D">
+            <init_from>image_5</init_from>
+          </surface>
+        </newparam>
+        <newparam sid="sampler_5">
+          <sampler2D>
+            <source>surface_5</source>
+            <wrap_s>WRAP</wrap_s>
+            <wrap_t>WRAP</wrap_t>
+          </sampler2D>
+        </newparam>
+        <technique sid="common">
+          <phong>
+            <emission>
+              <color>0 0 0 1</color>
+            </emission>
+            <ambient>
+              <color>0.1 0.1 0.1 1</color>
+            </ambient>
+            <diffuse>
+              <texture texture="sampler_5" texcoord="UVSET0" />
+            </diffuse>
+            <specular>
+              <color>0.65 0.65 0.65 1</color>
+            </specular>
+            <shininess>
+              <float>180</float>
+            </shininess>
+            <transparent opaque="A_ONE">
+              <color>1 1 1 1</color>
+            </transparent>
+            <transparency>
+              <float>1</float>
+            </transparency>
+            <index_of_refraction>
+              <float>1</float>
+            </index_of_refraction>
+          </phong>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="effect_6">
+      <profile_COMMON>
+        <newparam sid="surface_6">
+          <surface type="2D">
+            <init_from>image_6</init_from>
+          </surface>
+        </newparam>
+        <newparam sid="sampler_6">
+          <sampler2D>
+            <source>surface_6</source>
+            <wrap_s>WRAP</wrap_s>
+            <wrap_t>WRAP</wrap_t>
+          </sampler2D>
+        </newparam>
+        <technique sid="common">
+          <phong>
+            <emission>
+              <color>0 0 0 1</color>
+            </emission>
+            <ambient>
+              <color>0.1 0.1 0.1 1</color>
+            </ambient>
+            <diffuse>
+              <texture texture="sampler_6" texcoord="UVSET0" />
+            </diffuse>
+            <specular>
+              <color>0.65 0.65 0.65 1</color>
+            </specular>
+            <shininess>
+              <float>180</float>
+            </shininess>
+            <transparent opaque="A_ONE">
+              <color>1 1 1 1</color>
+            </transparent>
+            <transparency>
+              <float>1</float>
+            </transparency>
+            <index_of_refraction>
+              <float>1</float>
+            </index_of_refraction>
+          </phong>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="effect_7">
+      <profile_COMMON>
+        <technique sid="common">
+          <phong>
+            <emission>
+              <color>0 0 0 1</color>
+            </emission>
+            <ambient>
+              <color>0.1 0.1 0.1 1</color>
+            </ambient>
+            <diffuse>
+              <color>0.63921568627450975 0.803921568627451 0.84313725490196079 1</color>
+            </diffuse>
+            <specular>
+              <color>0.12 0.12 0.12 1</color>
+            </specular>
+            <shininess>
+              <float>40</float>
+            </shininess>
+            <transparent opaque="A_ONE">
+              <color>1 1 1 1</color>
+            </transparent>
+            <transparency>
+              <float>0.3</float>
+            </transparency>
+            <index_of_refraction>
+              <float>1.5</float>
+            </index_of_refraction>
+          </phong>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="effect_8">
+      <profile_COMMON>
+        <newparam sid="surface_8">
+          <surface type="2D">
+            <init_from>image_8</init_from>
+          </surface>
+        </newparam>
+        <newparam sid="sampler_8">
+          <sampler2D>
+            <source>surface_8</source>
+            <wrap_s>WRAP</wrap_s>
+            <wrap_t>WRAP</wrap_t>
+          </sampler2D>
+        </newparam>
+        <technique sid="common">
+          <phong>
+            <emission>
+              <color>0 0 0 1</color>
+            </emission>
+            <ambient>
+              <color>0.1 0.1 0.1 1</color>
+            </ambient>
+            <diffuse>
+              <texture texture="sampler_8" texcoord="UVSET0" />
+            </diffuse>
+            <specular>
+              <color>0.65 0.65 0.65 1</color>
+            </specular>
+            <shininess>
+              <float>180</float>
+            </shininess>
+            <transparent opaque="A_ONE">
+              <color>1 1 1 1</color>
+            </transparent>
+            <transparency>
+              <float>1</float>
+            </transparency>
+            <index_of_refraction>
+              <float>1</float>
+            </index_of_refraction>
+          </phong>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="effect_9">
+      <profile_COMMON>
+        <newparam sid="surface_9">
+          <surface type="2D">
+            <init_from>image_9</init_from>
+          </surface>
+        </newparam>
+        <newparam sid="sampler_9">
+          <sampler2D>
+            <source>surface_9</source>
+            <wrap_s>WRAP</wrap_s>
+            <wrap_t>WRAP</wrap_t>
+          </sampler2D>
+        </newparam>
+        <technique sid="common">
+          <phong>
+            <emission>
+              <color>0 0 0 1</color>
+            </emission>
+            <ambient>
+              <color>0.1 0.1 0.1 1</color>
+            </ambient>
+            <diffuse>
+              <texture texture="sampler_9" texcoord="UVSET0" />
+            </diffuse>
+            <specular>
+              <color>0.65 0.65 0.65 1</color>
+            </specular>
+            <shininess>
+              <float>180</float>
+            </shininess>
+            <transparent opaque="A_ONE">
+              <color>1 1 1 1</color>
+            </transparent>
+            <transparency>
+              <float>1</float>
+            </transparency>
+            <index_of_refraction>
+              <float>1</float>
+            </index_of_refraction>
+          </phong>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="effect_10">
+      <profile_COMMON>
+        <newparam sid="surface_10">
+          <surface type="2D">
+            <init_from>image_10</init_from>
+          </surface>
+        </newparam>
+        <newparam sid="sampler_10">
+          <sampler2D>
+            <source>surface_10</source>
+            <wrap_s>WRAP</wrap_s>
+            <wrap_t>WRAP</wrap_t>
+          </sampler2D>
+        </newparam>
+        <technique sid="common">
+          <phong>
+            <emission>
+              <color>0 0 0 1</color>
+            </emission>
+            <ambient>
+              <color>0.1 0.1 0.1 1</color>
+            </ambient>
+            <diffuse>
+              <texture texture="sampler_10" texcoord="UVSET0" />
+            </diffuse>
+            <specular>
+              <color>0.65 0.65 0.65 1</color>
+            </specular>
+            <shininess>
+              <float>180</float>
+            </shininess>
+            <transparent opaque="A_ONE">
+              <color>1 1 1 1</color>
+            </transparent>
+            <transparency>
+              <float>1</float>
+            </transparency>
+            <index_of_refraction>
+              <float>1</float>
+            </index_of_refraction>
+          </phong>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="effect_11">
+      <profile_COMMON>
+        <newparam sid="surface_11">
+          <surface type="2D">
+            <init_from>image_11</init_from>
+          </surface>
+        </newparam>
+        <newparam sid="sampler_11">
+          <sampler2D>
+            <source>surface_11</source>
+            <wrap_s>WRAP</wrap_s>
+            <wrap_t>WRAP</wrap_t>
+          </sampler2D>
+        </newparam>
+        <technique sid="common">
+          <phong>
+            <emission>
+              <color>0 0 0 1</color>
+            </emission>
+            <ambient>
+              <color>0.1 0.1 0.1 1</color>
+            </ambient>
+            <diffuse>
+              <texture texture="sampler_11" texcoord="UVSET0" />
+            </diffuse>
+            <specular>
+              <color>0.65 0.65 0.65 1</color>
+            </specular>
+            <shininess>
+              <float>180</float>
+            </shininess>
+            <transparent opaque="A_ONE">
+              <color>1 1 1 1</color>
+            </transparent>
+            <transparency>
+              <float>1</float>
+            </transparency>
+            <index_of_refraction>
+              <float>1</float>
+            </index_of_refraction>
+          </phong>
+        </technique>
+      </profile_COMMON>
+    </effect>
+  </library_effects>
+  <library_materials>
+    <material id="material_0" name="Base_slab_Concrete">
+      <instance_effect url="#effect_0" />
+    </material>
+    <material id="material_1" name="Main_volume_Paint">
+      <instance_effect url="#effect_1" />
+    </material>
+    <material id="material_2" name="Side_volume_Wood">
+      <instance_effect url="#effect_2" />
+    </material>
+    <material id="material_3" name="Entry_step_Concrete">
+      <instance_effect url="#effect_3" />
+    </material>
+    <material id="material_4" name="Canopy_Metal">
+      <instance_effect url="#effect_4" />
+    </material>
+    <material id="material_5" name="Column_Metal">
+      <instance_effect url="#effect_5" />
+    </material>
+    <material id="material_6" name="Column_Metal">
+      <instance_effect url="#effect_6" />
+    </material>
+    <material id="material_7" name="Window_glass_Glass">
+      <instance_effect url="#effect_7" />
+    </material>
+    <material id="material_8" name="Window_left_frame_Metal">
+      <instance_effect url="#effect_8" />
+    </material>
+    <material id="material_9" name="Window_right_frame_Metal">
+      <instance_effect url="#effect_9" />
+    </material>
+    <material id="material_10" name="Window_top_frame_Metal">
+      <instance_effect url="#effect_10" />
+    </material>
+    <material id="material_11" name="Window_sill_Metal">
+      <instance_effect url="#effect_11" />
+    </material>
+  </library_materials>
+  <library_geometries>
+    <geometry id="mesh_0" name="Base_slab">
+      <mesh>
+        <source id="mesh_0-positions">
+          <float_array id="mesh_0-positions-array" count="24">0 0 -200 6000 0 -200 6000 4000 -200 0 4000 -200 0 0 0 6000 0 0 6000 4000 0 0 4000 0</float_array>
+          <technique_common>
+            <accessor source="#mesh_0-positions-array" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="mesh_0-normals">
+          <float_array id="mesh_0-normals-array" count="72">0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 1 0 0 1 0 0 1 0 0 1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#mesh_0-normals-array" count="24" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="mesh_0-uv">
+          <float_array id="mesh_0-uv-array" count="48">0 4 6 4 6 0 0 0 0 0 6 0 6 4 0 4 0 -0.2 6 -0.2 6 0 0 0 0 -0.2 4 -0.2 4 0 0 0 6 -0.2 0 -0.2 0 0 6 0 4 -0.2 0 -0.2 0 0 4 0</float_array>
+          <technique_common>
+            <accessor source="#mesh_0-uv-array" count="24" stride="2">
+              <param name="S" type="float" />
+              <param name="T" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="mesh_0-vertices">
+          <input semantic="POSITION" source="#mesh_0-positions" />
+        </vertices>
+        <triangles material="mat" count="12">
+          <input semantic="VERTEX" source="#mesh_0-vertices" offset="0" />
+          <input semantic="NORMAL" source="#mesh_0-normals" offset="1" />
+          <input semantic="TEXCOORD" source="#mesh_0-uv" offset="2" set="0" />
+          <p>0 3 3 3 0 0 2 1 1 2 1 1 1 2 2 0 3 3 7 7 7 4 4 4 5 5 5 5 5 5 6 6 6 7 7 7 4 11 11 0 8 8 1 9 9 1 9 9 5 10 10 4 11 11 5 15 15 1 12 12 2 13 13 2 13 13 6 14 14 5 15 15 6 19 19 2 16 16 3 17 17 3 17 17 7 18 18 6 19 19 7 23 23 3 20 20 0 21 21 0 21 21 4 22 22 7 23 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="mesh_1" name="Main_volume">
+      <mesh>
+        <source id="mesh_1-positions">
+          <float_array id="mesh_1-positions-array" count="48">400 400 0 3500 400 0 3500 3000 0 400 3000 0 400 400 2700 3500 400 2700 3500 3000 2700 400 3000 2700 1400 400 650 2400 400 650 2400 400 2050 1400 400 2050 1400 3000 650 2400 3000 650 2400 3000 2050 1400 3000 2050</float_array>
+          <technique_common>
+            <accessor source="#mesh_1-positions-array" count="16" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="mesh_1-normals">
+          <float_array id="mesh_1-normals-array" count="192">0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 1 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 1 0 0 1 0 0 1 0 0 1 0 0</float_array>
+          <technique_common>
+            <accessor source="#mesh_1-normals-array" count="64" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="mesh_1-uv">
+          <float_array id="mesh_1-uv-array" count="128">0.4 3 3.5 3 3.5 0.4 0.4 0.4 0.4 0.4 3.5 0.4 3.5 3 0.4 3 0.4 0 3 0 3 2.7 0.4 2.7 3 0 0.4 0 0.4 2.7 3 2.7 0.4 0 3.5 0 2.4 0.65 1.4 0.65 3.5 0 0.4 0 1.4 0.65 2.4 0.65 1.4 0.4 2.4 0.4 2.4 3 1.4 3 3.5 0 3.5 2.7 2.4 2.05 2.4 0.65 3.5 2.7 3.5 0 2.4 0.65 2.4 2.05 0.4 0.65 0.4 2.05 3 2.05 3 0.65 3.5 2.7 0.4 2.7 1.4 2.05 2.4 2.05 0.4 2.7 3.5 2.7 2.4 2.05 1.4 2.05 2.4 0.4 1.4 0.4 1.4 3 2.4 3 0.4 2.7 0.4 0 1.4 0.65 1.4 2.05 0.4 0 0.4 2.7 1.4 2.05 1.4 0.65 0.4 2.05 0.4 0.65 3 0.65 3 2.05</float_array>
+          <technique_common>
+            <accessor source="#mesh_1-uv-array" count="64" stride="2">
+              <param name="S" type="float" />
+              <param name="T" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="mesh_1-vertices">
+          <input semantic="POSITION" source="#mesh_1-positions" />
+        </vertices>
+        <triangles material="mat" count="32">
+          <input semantic="VERTEX" source="#mesh_1-vertices" offset="0" />
+          <input semantic="NORMAL" source="#mesh_1-normals" offset="1" />
+          <input semantic="TEXCOORD" source="#mesh_1-uv" offset="2" set="0" />
+          <p>0 3 3 3 0 0 2 1 1 2 1 1 1 2 2 0 3 3 7 7 7 4 4 4 5 5 5 5 5 5 6 6 6 7 7 7 5 11 11 1 8 8 2 9 9 2 9 9 6 10 10 5 11 11 7 15 15 3 12 12 0 13 13 0 13 13 4 14 14 7 15 15 8 19 19 0 16 16 1 17 17 1 17 17 9 18 18 8 19 19 13 23 23 2 20 20 3 21 21 3 21 21 12 22 22 13 23 23 12 27 27 8 24 24 9 25 25 9 25 25 13 26 26 12 27 27 9 31 31 1 28 28 5 29 29 5 29 29 10 30 30 9 31 31 14 35 35 6 32 32 2 33 33 2 33 33 13 34 34 14 35 35 13 39 39 9 36 36 10 37 37 10 37 37 14 38 38 13 39 39 10 43 43 5 40 40 4 41 41 4 41 41 11 42 42 10 43 43 15 47 47 7 44 44 6 45 45 6 45 45 14 46 46 15 47 47 14 51 51 10 48 48 11 49 49 11 49 49 15 50 50 14 51 51 11 55 55 4 52 52 0 53 53 0 53 53 8 54 54 11 55 55 12 59 59 3 56 56 7 57 57 7 57 57 15 58 58 12 59 59 15 63 63 11 60 60 8 61 61 8 61 61 12 62 62 15 63 63</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="mesh_2" name="Side_volume">
+      <mesh>
+        <source id="mesh_2-positions">
+          <float_array id="mesh_2-positions-array" count="24">3500 1100 0 5500 1100 0 5500 3300 0 3500 3300 0 3500 1100 1900 5500 1100 1900 5500 3300 1900 3500 3300 1900</float_array>
+          <technique_common>
+            <accessor source="#mesh_2-positions-array" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="mesh_2-normals">
+          <float_array id="mesh_2-normals-array" count="72">0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 1 0 0 1 0 0 1 0 0 1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#mesh_2-normals-array" count="24" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="mesh_2-uv">
+          <float_array id="mesh_2-uv-array" count="48">3.5 3.3 5.5 3.3 5.5 1.1 3.5 1.1 3.5 1.1 5.5 1.1 5.5 3.3 3.5 3.3 3.5 0 5.5 0 5.5 1.9 3.5 1.9 1.1 0 3.3 0 3.3 1.9 1.1 1.9 5.5 0 3.5 0 3.5 1.9 5.5 1.9 3.3 0 1.1 0 1.1 1.9 3.3 1.9</float_array>
+          <technique_common>
+            <accessor source="#mesh_2-uv-array" count="24" stride="2">
+              <param name="S" type="float" />
+              <param name="T" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="mesh_2-vertices">
+          <input semantic="POSITION" source="#mesh_2-positions" />
+        </vertices>
+        <triangles material="mat" count="12">
+          <input semantic="VERTEX" source="#mesh_2-vertices" offset="0" />
+          <input semantic="NORMAL" source="#mesh_2-normals" offset="1" />
+          <input semantic="TEXCOORD" source="#mesh_2-uv" offset="2" set="0" />
+          <p>0 3 3 3 0 0 2 1 1 2 1 1 1 2 2 0 3 3 7 7 7 4 4 4 5 5 5 5 5 5 6 6 6 7 7 7 4 11 11 0 8 8 1 9 9 1 9 9 5 10 10 4 11 11 5 15 15 1 12 12 2 13 13 2 13 13 6 14 14 5 15 15 6 19 19 2 16 16 3 17 17 3 17 17 7 18 18 6 19 19 7 23 23 3 20 20 0 21 21 0 21 21 4 22 22 7 23 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="mesh_3" name="Entry_step">
+      <mesh>
+        <source id="mesh_3-positions">
+          <float_array id="mesh_3-positions-array" count="24">900 -200 0 2500 -200 0 2500 450 0 900 450 0 900 -200 180 2500 -200 180 2500 450 180 900 450 180</float_array>
+          <technique_common>
+            <accessor source="#mesh_3-positions-array" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="mesh_3-normals">
+          <float_array id="mesh_3-normals-array" count="72">0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 1 0 0 1 0 0 1 0 0 1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#mesh_3-normals-array" count="24" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="mesh_3-uv">
+          <float_array id="mesh_3-uv-array" count="48">0.9 0.45 2.5 0.45 2.5 -0.2 0.9 -0.2 0.9 -0.2 2.5 -0.2 2.5 0.45 0.9 0.45 0.9 0 2.5 0 2.5 0.18 0.9 0.18 -0.2 0 0.45 0 0.45 0.18 -0.2 0.18 2.5 0 0.9 0 0.9 0.18 2.5 0.18 0.45 0 -0.2 0 -0.2 0.18 0.45 0.18</float_array>
+          <technique_common>
+            <accessor source="#mesh_3-uv-array" count="24" stride="2">
+              <param name="S" type="float" />
+              <param name="T" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="mesh_3-vertices">
+          <input semantic="POSITION" source="#mesh_3-positions" />
+        </vertices>
+        <triangles material="mat" count="12">
+          <input semantic="VERTEX" source="#mesh_3-vertices" offset="0" />
+          <input semantic="NORMAL" source="#mesh_3-normals" offset="1" />
+          <input semantic="TEXCOORD" source="#mesh_3-uv" offset="2" set="0" />
+          <p>0 3 3 3 0 0 2 1 1 2 1 1 1 2 2 0 3 3 7 7 7 4 4 4 5 5 5 5 5 5 6 6 6 7 7 7 4 11 11 0 8 8 1 9 9 1 9 9 5 10 10 4 11 11 5 15 15 1 12 12 2 13 13 2 13 13 6 14 14 5 15 15 6 19 19 2 16 16 3 17 17 3 17 17 7 18 18 6 19 19 7 23 23 3 20 20 0 21 21 0 21 21 4 22 22 7 23 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="mesh_4" name="Canopy">
+      <mesh>
+        <source id="mesh_4-positions">
+          <float_array id="mesh_4-positions-array" count="24">650 0 2250 2850 0 2250 2850 900 2250 650 900 2250 650 0 2400 2850 0 2400 2850 900 2400 650 900 2400</float_array>
+          <technique_common>
+            <accessor source="#mesh_4-positions-array" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="mesh_4-normals">
+          <float_array id="mesh_4-normals-array" count="72">0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 1 0 0 1 0 0 1 0 0 1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#mesh_4-normals-array" count="24" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="mesh_4-uv">
+          <float_array id="mesh_4-uv-array" count="48">0.65 0.9 2.85 0.9 2.85 0 0.65 0 0.65 0 2.85 0 2.85 0.9 0.65 0.9 0.65 2.25 2.85 2.25 2.85 2.4 0.65 2.4 0 2.25 0.9 2.25 0.9 2.4 0 2.4 2.85 2.25 0.65 2.25 0.65 2.4 2.85 2.4 0.9 2.25 0 2.25 0 2.4 0.9 2.4</float_array>
+          <technique_common>
+            <accessor source="#mesh_4-uv-array" count="24" stride="2">
+              <param name="S" type="float" />
+              <param name="T" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="mesh_4-vertices">
+          <input semantic="POSITION" source="#mesh_4-positions" />
+        </vertices>
+        <triangles material="mat" count="12">
+          <input semantic="VERTEX" source="#mesh_4-vertices" offset="0" />
+          <input semantic="NORMAL" source="#mesh_4-normals" offset="1" />
+          <input semantic="TEXCOORD" source="#mesh_4-uv" offset="2" set="0" />
+          <p>0 3 3 3 0 0 2 1 1 2 1 1 1 2 2 0 3 3 7 7 7 4 4 4 5 5 5 5 5 5 6 6 6 7 7 7 4 11 11 0 8 8 1 9 9 1 9 9 5 10 10 4 11 11 5 15 15 1 12 12 2 13 13 2 13 13 6 14 14 5 15 15 6 19 19 2 16 16 3 17 17 3 17 17 7 18 18 6 19 19 7 23 23 3 20 20 0 21 21 0 21 21 4 22 22 7 23 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="mesh_5" name="Column">
+      <mesh>
+        <source id="mesh_5-positions">
+          <float_array id="mesh_5-positions-array" count="24">700 50 0 850 50 0 850 200 0 700 200 0 700 50 2250 850 50 2250 850 200 2250 700 200 2250</float_array>
+          <technique_common>
+            <accessor source="#mesh_5-positions-array" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="mesh_5-normals">
+          <float_array id="mesh_5-normals-array" count="72">0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 1 0 0 1 0 0 1 0 0 1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#mesh_5-normals-array" count="24" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="mesh_5-uv">
+          <float_array id="mesh_5-uv-array" count="48">0.7 0.2 0.85 0.2 0.85 0.05 0.7 0.05 0.7 0.05 0.85 0.05 0.85 0.2 0.7 0.2 0.7 0 0.85 0 0.85 2.25 0.7 2.25 0.05 0 0.2 0 0.2 2.25 0.05 2.25 0.85 0 0.7 0 0.7 2.25 0.85 2.25 0.2 0 0.05 0 0.05 2.25 0.2 2.25</float_array>
+          <technique_common>
+            <accessor source="#mesh_5-uv-array" count="24" stride="2">
+              <param name="S" type="float" />
+              <param name="T" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="mesh_5-vertices">
+          <input semantic="POSITION" source="#mesh_5-positions" />
+        </vertices>
+        <triangles material="mat" count="12">
+          <input semantic="VERTEX" source="#mesh_5-vertices" offset="0" />
+          <input semantic="NORMAL" source="#mesh_5-normals" offset="1" />
+          <input semantic="TEXCOORD" source="#mesh_5-uv" offset="2" set="0" />
+          <p>0 3 3 3 0 0 2 1 1 2 1 1 1 2 2 0 3 3 7 7 7 4 4 4 5 5 5 5 5 5 6 6 6 7 7 7 4 11 11 0 8 8 1 9 9 1 9 9 5 10 10 4 11 11 5 15 15 1 12 12 2 13 13 2 13 13 6 14 14 5 15 15 6 19 19 2 16 16 3 17 17 3 17 17 7 18 18 6 19 19 7 23 23 3 20 20 0 21 21 0 21 21 4 22 22 7 23 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="mesh_6" name="Column">
+      <mesh>
+        <source id="mesh_6-positions">
+          <float_array id="mesh_6-positions-array" count="24">2650 50 0 2800 50 0 2800 200 0 2650 200 0 2650 50 2250 2800 50 2250 2800 200 2250 2650 200 2250</float_array>
+          <technique_common>
+            <accessor source="#mesh_6-positions-array" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="mesh_6-normals">
+          <float_array id="mesh_6-normals-array" count="72">0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 1 0 0 1 0 0 1 0 0 1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#mesh_6-normals-array" count="24" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="mesh_6-uv">
+          <float_array id="mesh_6-uv-array" count="48">2.65 0.2 2.8 0.2 2.8 0.05 2.65 0.05 2.65 0.05 2.8 0.05 2.8 0.2 2.65 0.2 2.65 0 2.8 0 2.8 2.25 2.65 2.25 0.05 0 0.2 0 0.2 2.25 0.05 2.25 2.8 0 2.65 0 2.65 2.25 2.8 2.25 0.2 0 0.05 0 0.05 2.25 0.2 2.25</float_array>
+          <technique_common>
+            <accessor source="#mesh_6-uv-array" count="24" stride="2">
+              <param name="S" type="float" />
+              <param name="T" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="mesh_6-vertices">
+          <input semantic="POSITION" source="#mesh_6-positions" />
+        </vertices>
+        <triangles material="mat" count="12">
+          <input semantic="VERTEX" source="#mesh_6-vertices" offset="0" />
+          <input semantic="NORMAL" source="#mesh_6-normals" offset="1" />
+          <input semantic="TEXCOORD" source="#mesh_6-uv" offset="2" set="0" />
+          <p>0 3 3 3 0 0 2 1 1 2 1 1 1 2 2 0 3 3 7 7 7 4 4 4 5 5 5 5 5 5 6 6 6 7 7 7 4 11 11 0 8 8 1 9 9 1 9 9 5 10 10 4 11 11 5 15 15 1 12 12 2 13 13 2 13 13 6 14 14 5 15 15 6 19 19 2 16 16 3 17 17 3 17 17 7 18 18 6 19 19 7 23 23 3 20 20 0 21 21 0 21 21 4 22 22 7 23 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="mesh_7" name="Window_glass">
+      <mesh>
+        <source id="mesh_7-positions">
+          <float_array id="mesh_7-positions-array" count="24">1400 425 650 2400 425 650 2400 437 650 1400 437 650 1400 425 2050 2400 425 2050 2400 437 2050 1400 437 2050</float_array>
+          <technique_common>
+            <accessor source="#mesh_7-positions-array" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="mesh_7-normals">
+          <float_array id="mesh_7-normals-array" count="72">0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 1 0 0 1 0 0 1 0 0 1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#mesh_7-normals-array" count="24" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="mesh_7-uv">
+          <float_array id="mesh_7-uv-array" count="48">1.4 0.437 2.4 0.437 2.4 0.425 1.4 0.425 1.4 0.425 2.4 0.425 2.4 0.437 1.4 0.437 1.4 0.65 2.4 0.65 2.4 2.05 1.4 2.05 0.425 0.65 0.437 0.65 0.437 2.05 0.425 2.05 2.4 0.65 1.4 0.65 1.4 2.05 2.4 2.05 0.437 0.65 0.425 0.65 0.425 2.05 0.437 2.05</float_array>
+          <technique_common>
+            <accessor source="#mesh_7-uv-array" count="24" stride="2">
+              <param name="S" type="float" />
+              <param name="T" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="mesh_7-vertices">
+          <input semantic="POSITION" source="#mesh_7-positions" />
+        </vertices>
+        <triangles material="mat" count="12">
+          <input semantic="VERTEX" source="#mesh_7-vertices" offset="0" />
+          <input semantic="NORMAL" source="#mesh_7-normals" offset="1" />
+          <input semantic="TEXCOORD" source="#mesh_7-uv" offset="2" set="0" />
+          <p>0 3 3 3 0 0 2 1 1 2 1 1 1 2 2 0 3 3 7 7 7 4 4 4 5 5 5 5 5 5 6 6 6 7 7 7 4 11 11 0 8 8 1 9 9 1 9 9 5 10 10 4 11 11 5 15 15 1 12 12 2 13 13 2 13 13 6 14 14 5 15 15 6 19 19 2 16 16 3 17 17 3 17 17 7 18 18 6 19 19 7 23 23 3 20 20 0 21 21 0 21 21 4 22 22 7 23 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="mesh_8" name="Window_left_frame">
+      <mesh>
+        <source id="mesh_8-positions">
+          <float_array id="mesh_8-positions-array" count="24">1375 395 625 1400 395 625 1400 450 625 1375 450 625 1375 395 2075 1400 395 2075 1400 450 2075 1375 450 2075</float_array>
+          <technique_common>
+            <accessor source="#mesh_8-positions-array" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="mesh_8-normals">
+          <float_array id="mesh_8-normals-array" count="72">0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 1 0 0 1 0 0 1 0 0 1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#mesh_8-normals-array" count="24" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="mesh_8-uv">
+          <float_array id="mesh_8-uv-array" count="48">1.375 0.45 1.4 0.45 1.4 0.395 1.375 0.395 1.375 0.395 1.4 0.395 1.4 0.45 1.375 0.45 1.375 0.625 1.4 0.625 1.4 2.075 1.375 2.075 0.395 0.625 0.45 0.625 0.45 2.075 0.395 2.075 1.4 0.625 1.375 0.625 1.375 2.075 1.4 2.075 0.45 0.625 0.395 0.625 0.395 2.075 0.45 2.075</float_array>
+          <technique_common>
+            <accessor source="#mesh_8-uv-array" count="24" stride="2">
+              <param name="S" type="float" />
+              <param name="T" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="mesh_8-vertices">
+          <input semantic="POSITION" source="#mesh_8-positions" />
+        </vertices>
+        <triangles material="mat" count="12">
+          <input semantic="VERTEX" source="#mesh_8-vertices" offset="0" />
+          <input semantic="NORMAL" source="#mesh_8-normals" offset="1" />
+          <input semantic="TEXCOORD" source="#mesh_8-uv" offset="2" set="0" />
+          <p>0 3 3 3 0 0 2 1 1 2 1 1 1 2 2 0 3 3 7 7 7 4 4 4 5 5 5 5 5 5 6 6 6 7 7 7 4 11 11 0 8 8 1 9 9 1 9 9 5 10 10 4 11 11 5 15 15 1 12 12 2 13 13 2 13 13 6 14 14 5 15 15 6 19 19 2 16 16 3 17 17 3 17 17 7 18 18 6 19 19 7 23 23 3 20 20 0 21 21 0 21 21 4 22 22 7 23 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="mesh_9" name="Window_right_frame">
+      <mesh>
+        <source id="mesh_9-positions">
+          <float_array id="mesh_9-positions-array" count="24">2400 395 625 2425 395 625 2425 450 625 2400 450 625 2400 395 2075 2425 395 2075 2425 450 2075 2400 450 2075</float_array>
+          <technique_common>
+            <accessor source="#mesh_9-positions-array" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="mesh_9-normals">
+          <float_array id="mesh_9-normals-array" count="72">0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 1 0 0 1 0 0 1 0 0 1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#mesh_9-normals-array" count="24" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="mesh_9-uv">
+          <float_array id="mesh_9-uv-array" count="48">2.4 0.45 2.425 0.45 2.425 0.395 2.4 0.395 2.4 0.395 2.425 0.395 2.425 0.45 2.4 0.45 2.4 0.625 2.425 0.625 2.425 2.075 2.4 2.075 0.395 0.625 0.45 0.625 0.45 2.075 0.395 2.075 2.425 0.625 2.4 0.625 2.4 2.075 2.425 2.075 0.45 0.625 0.395 0.625 0.395 2.075 0.45 2.075</float_array>
+          <technique_common>
+            <accessor source="#mesh_9-uv-array" count="24" stride="2">
+              <param name="S" type="float" />
+              <param name="T" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="mesh_9-vertices">
+          <input semantic="POSITION" source="#mesh_9-positions" />
+        </vertices>
+        <triangles material="mat" count="12">
+          <input semantic="VERTEX" source="#mesh_9-vertices" offset="0" />
+          <input semantic="NORMAL" source="#mesh_9-normals" offset="1" />
+          <input semantic="TEXCOORD" source="#mesh_9-uv" offset="2" set="0" />
+          <p>0 3 3 3 0 0 2 1 1 2 1 1 1 2 2 0 3 3 7 7 7 4 4 4 5 5 5 5 5 5 6 6 6 7 7 7 4 11 11 0 8 8 1 9 9 1 9 9 5 10 10 4 11 11 5 15 15 1 12 12 2 13 13 2 13 13 6 14 14 5 15 15 6 19 19 2 16 16 3 17 17 3 17 17 7 18 18 6 19 19 7 23 23 3 20 20 0 21 21 0 21 21 4 22 22 7 23 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="mesh_10" name="Window_top_frame">
+      <mesh>
+        <source id="mesh_10-positions">
+          <float_array id="mesh_10-positions-array" count="24">1375 395 2050 2425 395 2050 2425 450 2050 1375 450 2050 1375 395 2075 2425 395 2075 2425 450 2075 1375 450 2075</float_array>
+          <technique_common>
+            <accessor source="#mesh_10-positions-array" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="mesh_10-normals">
+          <float_array id="mesh_10-normals-array" count="72">0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 1 0 0 1 0 0 1 0 0 1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#mesh_10-normals-array" count="24" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="mesh_10-uv">
+          <float_array id="mesh_10-uv-array" count="48">1.375 0.45 2.425 0.45 2.425 0.395 1.375 0.395 1.375 0.395 2.425 0.395 2.425 0.45 1.375 0.45 1.375 2.05 2.425 2.05 2.425 2.075 1.375 2.075 0.395 2.05 0.45 2.05 0.45 2.075 0.395 2.075 2.425 2.05 1.375 2.05 1.375 2.075 2.425 2.075 0.45 2.05 0.395 2.05 0.395 2.075 0.45 2.075</float_array>
+          <technique_common>
+            <accessor source="#mesh_10-uv-array" count="24" stride="2">
+              <param name="S" type="float" />
+              <param name="T" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="mesh_10-vertices">
+          <input semantic="POSITION" source="#mesh_10-positions" />
+        </vertices>
+        <triangles material="mat" count="12">
+          <input semantic="VERTEX" source="#mesh_10-vertices" offset="0" />
+          <input semantic="NORMAL" source="#mesh_10-normals" offset="1" />
+          <input semantic="TEXCOORD" source="#mesh_10-uv" offset="2" set="0" />
+          <p>0 3 3 3 0 0 2 1 1 2 1 1 1 2 2 0 3 3 7 7 7 4 4 4 5 5 5 5 5 5 6 6 6 7 7 7 4 11 11 0 8 8 1 9 9 1 9 9 5 10 10 4 11 11 5 15 15 1 12 12 2 13 13 2 13 13 6 14 14 5 15 15 6 19 19 2 16 16 3 17 17 3 17 17 7 18 18 6 19 19 7 23 23 3 20 20 0 21 21 0 21 21 4 22 22 7 23 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="mesh_11" name="Window_sill">
+      <mesh>
+        <source id="mesh_11-positions">
+          <float_array id="mesh_11-positions-array" count="24">1375 370 625 2425 370 625 2425 460 625 1375 460 625 1375 370 650 2425 370 650 2425 460 650 1375 460 650</float_array>
+          <technique_common>
+            <accessor source="#mesh_11-positions-array" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="mesh_11-normals">
+          <float_array id="mesh_11-normals-array" count="72">0 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0 1 0 0 1 0 0 1 0 0 1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 1 0 0 1 0 0 1 0 0 1 0 0 0 1 0 0 1 0 0 1 0 0 1 0 -1 0 0 -1 0 0 -1 0 0 -1 0 0</float_array>
+          <technique_common>
+            <accessor source="#mesh_11-normals-array" count="24" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="mesh_11-uv">
+          <float_array id="mesh_11-uv-array" count="48">1.375 0.46 2.425 0.46 2.425 0.37 1.375 0.37 1.375 0.37 2.425 0.37 2.425 0.46 1.375 0.46 1.375 0.625 2.425 0.625 2.425 0.65 1.375 0.65 0.37 0.625 0.46 0.625 0.46 0.65 0.37 0.65 2.425 0.625 1.375 0.625 1.375 0.65 2.425 0.65 0.46 0.625 0.37 0.625 0.37 0.65 0.46 0.65</float_array>
+          <technique_common>
+            <accessor source="#mesh_11-uv-array" count="24" stride="2">
+              <param name="S" type="float" />
+              <param name="T" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="mesh_11-vertices">
+          <input semantic="POSITION" source="#mesh_11-positions" />
+        </vertices>
+        <triangles material="mat" count="12">
+          <input semantic="VERTEX" source="#mesh_11-vertices" offset="0" />
+          <input semantic="NORMAL" source="#mesh_11-normals" offset="1" />
+          <input semantic="TEXCOORD" source="#mesh_11-uv" offset="2" set="0" />
+          <p>0 3 3 3 0 0 2 1 1 2 1 1 1 2 2 0 3 3 7 7 7 4 4 4 5 5 5 5 5 5 6 6 6 7 7 7 4 11 11 0 8 8 1 9 9 1 9 9 5 10 10 4 11 11 5 15 15 1 12 12 2 13 13 2 13 13 6 14 14 5 15 15 6 19 19 2 16 16 3 17 17 3 17 17 7 18 18 6 19 19 7 23 23 3 20 20 0 21 21 0 21 21 4 22 22 7 23 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+  </library_geometries>
+  <library_visual_scenes>
+    <visual_scene id="Scene">
+      <node id="object_0" name="Base_slab" type="NODE">
+        <instance_geometry url="#mesh_0">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="mat" target="#material_0">
+                <bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0" />
+              </instance_material>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="object_1" name="Main_volume" type="NODE">
+        <instance_geometry url="#mesh_1">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="mat" target="#material_1">
+                <bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0" />
+              </instance_material>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="object_2" name="Side_volume" type="NODE">
+        <instance_geometry url="#mesh_2">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="mat" target="#material_2">
+                <bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0" />
+              </instance_material>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="object_3" name="Entry_step" type="NODE">
+        <instance_geometry url="#mesh_3">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="mat" target="#material_3">
+                <bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0" />
+              </instance_material>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="object_4" name="Canopy" type="NODE">
+        <instance_geometry url="#mesh_4">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="mat" target="#material_4">
+                <bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0" />
+              </instance_material>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="object_5" name="Column" type="NODE">
+        <instance_geometry url="#mesh_5">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="mat" target="#material_5">
+                <bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0" />
+              </instance_material>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="object_6" name="Column" type="NODE">
+        <instance_geometry url="#mesh_6">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="mat" target="#material_6">
+                <bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0" />
+              </instance_material>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="object_7" name="Window_glass" type="NODE">
+        <instance_geometry url="#mesh_7">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="mat" target="#material_7">
+                <bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0" />
+              </instance_material>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="object_8" name="Window_left_frame" type="NODE">
+        <instance_geometry url="#mesh_8">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="mat" target="#material_8">
+                <bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0" />
+              </instance_material>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="object_9" name="Window_right_frame" type="NODE">
+        <instance_geometry url="#mesh_9">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="mat" target="#material_9">
+                <bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0" />
+              </instance_material>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="object_10" name="Window_top_frame" type="NODE">
+        <instance_geometry url="#mesh_10">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="mat" target="#material_10">
+                <bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0" />
+              </instance_material>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="object_11" name="Window_sill" type="NODE">
+        <instance_geometry url="#mesh_11">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="mat" target="#material_11">
+                <bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0" />
+              </instance_material>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+    </visual_scene>
+  </library_visual_scenes>
+  <scene>
+    <instance_visual_scene url="#Scene" />
+  </scene>
+</COLLADA>

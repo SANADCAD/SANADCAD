@@ -1,0 +1,42 @@
+name: Deploy SANAD CAD Web Docs to Hostinger VPS
+
+on:
+  workflow_dispatch:
+  release:
+    types: [published]
+
+jobs:
+  deploy-hostinger-vps:
+    runs-on: ubuntu-latest
+    if: ${{ secrets.HOSTINGER_HOST != '' && secrets.HOSTINGER_USER != '' && secrets.HOSTINGER_SSH_KEY != '' }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Prepare static web documentation bundle
+        run: |
+          mkdir -p dist-web
+          cp README.md ARCHITECTURE.md ROADMAP.md CHANGELOG.md DEVELOPMENT_COMPLETION_MATRIX.md dist-web/
+          mkdir -p dist-web/assets
+          cp assets/sanadcad_icon.png dist-web/assets/ || true
+
+      - name: Setup SSH Agent from GitHub Secrets
+        uses: webfactory/ssh-agent@v0.9.0
+        with:
+          ssh-private-key: ${{ secrets.HOSTINGER_SSH_KEY }}
+
+      - name: Add VPS Host Key & Sync over SSH
+        env:
+          VPS_HOST: ${{ secrets.HOSTINGER_HOST }}
+          VPS_USER: ${{ secrets.HOSTINGER_USER }}
+          VPS_DIR: ${{ secrets.HOSTINGER_WEB_ROOT }}
+        run: |
+          mkdir -p ~/.ssh
+          ssh-keyscan -H "$VPS_HOST" >> ~/.ssh/known_hosts
+          rsync -avz --delete dist-web/ "$VPS_USER@$VPS_HOST:$VPS_DIR/"
+
+      - name: Verify HTTPS Endpoint (if configured)
+        if: ${{ secrets.HOSTINGER_HTTPS_URL != '' }}
+        run: |
+          curl -fsSLI "${{ secrets.HOSTINGER_HTTPS_URL }}"

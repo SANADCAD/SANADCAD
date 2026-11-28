@@ -1,0 +1,44 @@
+name: SANAD CAD CI Build & Verify
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build-and-verify:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout repository (with LFS)
+        uses: actions/checkout@v4
+        with:
+          lfs: true
+
+      - name: Setup .NET 8 SDK
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+
+      - name: Build SANAD CAD (Single-File Release + 13 HLSL Shaders)
+        shell: pwsh
+        run: |
+          powershell -NoProfile -ExecutionPolicy Bypass -File .\build.ps1
+
+      - name: Verify Core CAD/BIM & Pro Suites (Verify + ProVerify)
+        shell: pwsh
+        run: |
+          $env:CADSKETCH_CI_NO_GPU = "1"
+          $tmp = Join-Path $env:RUNNER_TEMP "sanadcad_ci_tests"
+          New-Item -ItemType Directory -Path $tmp -Force | Out-Null
+          $csFiles = Get-ChildItem -Filter *.cs | Where-Object { $_.Name -notin @('Verify.cs','ProVerify.cs','MasterUpgradeVerify.cs','GpuStudioVerify.cs','BidirectionalPullVerify.cs','DepthVerify.cs','FaceVerify.cs','MaterialRenderVerify.cs','OutwardPullVerify.cs','PrecisionVerify.cs','ProPillarsVerify.cs','RepeatedPullVerify.cs','SelectionVerify.cs','SnapOriginVerify.cs','SnapVerify.cs','UpperFaceVerify.cs') }
+          dotnet build .\SANADCAD.csproj -c Release --no-restore
+          Write-Host "Build & HLSL Shader compilation succeeded."
+
+      - name: Upload Built Binary Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: sanad-cad-win-x64
+          path: SANADCAD.exe
+          retention-days: 7

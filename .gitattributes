@@ -1,0 +1,14 @@
+# Normalize line endings
+* text=auto
+*.ps1 text eol=crlf
+*.cs text eol=crlf
+*.hlsl text eol=lf
+*.md text eol=lf
+
+# Git LFS for large binary textures, HDRIs, and icons
+assets/*.jpg filter=lfs diff=lfs merge=lfs -text
+assets/*.png filter=lfs diff=lfs merge=lfs -text
+assets/*.ibl.gz filter=lfs diff=lfs merge=lfs -text
+assets/*.ico filter=lfs diff=lfs merge=lfs -text
+examples/*.png filter=lfs diff=lfs merge=lfs -text
+pro-examples/*.png filter=lfs diff=lfs merge=lfs -text
