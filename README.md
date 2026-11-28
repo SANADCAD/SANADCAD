@@ -84,6 +84,26 @@
 - [ROADMAP.md](./ROADMAP.md) — Actionable community development tasks
 - [CONTRIBUTING.md](./CONTRIBUTING.md) · [SECURITY.md](./SECURITY.md) · [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md) · [CHANGELOG.md](./CHANGELOG.md) · [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md)
 
-## Contact
-- **Project Maintainer Email:** `sanadcad@gmail.com`
-- **Community & Support:** [GitHub Discussions](https://github.com/SANADCAD/SANADCAD/discussions) · [Issues](https://github.com/SANADCAD/SANADCAD/issues)
+---
+
+## Capabilities at a Glance
+
+| Domain | Implemented Engines & Capabilities |
+|---|---|
+| **CAD & Direct Modeling** | 2D/3D sketching, `HalfEdgeTopology` healing, Bidirectional & Slope-Preserving `Shift + Push/Pull`, `SolidBoolean`, `Fillet`, `Chamfer`, `Shell`, `Loft`, `Sweep` |
+| **BIM & Documentation** | `Walls`, `Slabs`, `Stairs`, `Roofs`, `Columns`, `Beams`, `CurtainWalls`, `Railings`, `Levels`, `XREF` linked projects, CSV Quantity Takeoff, 2D Vector `PDF`/`SVG` Sheets |
+| **GPU Compute & Memory** | Direct3D 11 `cs_5_0` (`Transform`, `Distances`, `RayPick`, `O(N+K)` `BroadPhaseClash`), `SoaPointCloud` (AVX2 + Floating Origin), `InstancedPrototypeGroup`, `VramMemoryManager` (LRU), D3D12 `DXR Tier 1.1` probe |
+| **PBR & Path Tracing** | Live Direct3D 11 PBR (`4096 PCSS` Shadows, `SSR`, `SSAO`, Beer-Lambert Water, `ACES`), Persistent GPU Monte Carlo Path Tracer (`BVH`, `MIS`, `Adaptive Sampling`, `Denoise`, `AOVs`) |
+| **Procedural & AI/MCP** | `GeometryNodeGraph`, `MaterialNode`, `ModifierStack`, Local HTTP AI Bridge (`127.0.0.1:18765`), `MCP` stdio/HTTP server, Session Persistence & `Open Recent` |
+| **File Exchange** | `.cadsketch` (`v1–v5`), `STEP AP214`, `IFC`, `GLB/glTF`, `USDA`, `DAE (COLLADA)`, `OBJ+MTL`, `STL`, `3MF`, `DXF (ASCII)`, `PDF`, `SVG` |
+
+---
+
+## الدعم والتحديثات والتواصل (Contact, Updates & Support)
+
+نرحب بجميع المطورين والمهندسين والمهتمين للمساهمة أو متابعة التحديثات أو تقديم الدعم والرعاية لتطوير **SANAD CAD**:
+
+- **التواصل المباشر مع مؤسس ومشرف المشروع (للدعم، الشراكات، أو التحديثات):** `sanadcad@gmail.com`
+- **مناقشات المجتمع والأفكار الجديدة:** [GitHub Discussions](https://github.com/SANADCAD/SANADCAD/discussions)
+- **الإبلاغ عن الأخطاء أو المساهمة البرمجية:** [GitHub Issues](https://github.com/SANADCAD/SANADCAD/issues) (ابدأ بمهام `good first issue`)
+- **متابعة الإصدارات والتحديثات:** اضغط **Watch → Releases** أعلى الصفحة ليصلك إشعار فوري عند صدور أي نسخة جديدة.
