@@ -1113,8 +1113,8 @@ public static class AiAgentBridge {
    return true;
   }
   if (head == "SAVE" || head == "EXPORT") {
-   string path = GetNamed(named, "path", tokens.Length > 1 ? tokens[1].Trim('"', '\'') : Path.Combine(BridgeDir, "ai_output.cadsketch"));
-   if (!Path.IsPathRooted(path)) path = Path.Combine(BridgeDir, path);
+   string rawPath = GetNamed(named, "path", tokens.Length > 1 ? tokens[1].Trim('"', '\'') : "ai_output.cadsketch");
+   string path = SecurityAndStability.SanitizeSafePath(BridgeDir, rawPath);
    string dir = Path.GetDirectoryName(Path.GetFullPath(path));
    if (!string.IsNullOrEmpty(dir)) Directory.CreateDirectory(dir);
    string ext = Path.GetExtension(path).ToLowerInvariant();
@@ -1122,16 +1122,16 @@ public static class AiAgentBridge {
    else if (ext == ".usda") AssetAndFormatIO.ExportUsda(path, scene.Items);
    else if (ext == ".ifc") AssetAndFormatIO.ExportIfc(path, scene.Items);
    else if (ext == ".step" || ext == ".stp") StepAndIfcExchange.ExportStep(path, scene.Items);
-   else if (ext == ".pdf") DocumentationSheets.ExportSheetPdf(path, scene, "CADSKETCH SHEET", "A-101", 1.2);
-   else if (ext == ".svg") DocumentationSheets.ExportSheetSvg(path, scene, "CADSKETCH SHEET", "A-101", 1.2);
+   else if (ext == ".pdf") DocumentationSheets.ExportSheetPdf(path, scene, "SANAD CAD SHEET", "A-101", 1.2);
+   else if (ext == ".svg") DocumentationSheets.ExportSheetSvg(path, scene, "SANAD CAD SHEET", "A-101", 1.2);
    else if (ext == ".stl") PrintExport.Stl(path, scene.Items, new ExportOptions { Unit = UnitDefinition.All[0], Scale = 1.0 });
    else ModelIO.Save(path, scene.Items, scene.Unit);
    logs.Add("Saved to " + path);
    return true;
   }
   if (head == "RENDER" || head == "SCREENSHOT") {
-   string path = GetNamed(named, "path", tokens.Length > 1 ? tokens[1].Trim('"', '\'') : Path.Combine(BridgeDir, "ai_render.png"));
-   if (!Path.IsPathRooted(path)) path = Path.Combine(BridgeDir, path);
+   string rawPath = GetNamed(named, "path", tokens.Length > 1 ? tokens[1].Trim('"', '\'') : "ai_render.png");
+   string path = SecurityAndStability.SanitizeSafePath(BridgeDir, rawPath);
    string dir = Path.GetDirectoryName(Path.GetFullPath(path));
    if (!string.IsNullOrEmpty(dir)) Directory.CreateDirectory(dir);
    int w = (int)GetNum(named, "w", nums, 0, 1280);
@@ -1328,16 +1328,16 @@ public static class AiAgentBridge {
 
  public static string BuildGuideMarkdown() {
   return
-@"# CadSketch-Studio — Universal AI Agent Drawing & Control Bridge
+@"# SANAD CAD — Universal AI Agent Drawing & Control Bridge
 
-> **Full Project & Coding Playbook:** Always read `./AGENTS.md` (and `CLAUDE.md` / `GEMINI.md`) for codebase architecture, C# 5 build rules, Z-Up coordinate conventions, and mandatory verification workflows.
+> **Full Project & Coding Playbook:** Always read `./AGENTS.md` (and `CLAUDE.md` / `GEMINI.md`) for codebase architecture, `.NET 8` build rules, Z-Up coordinate conventions, and mandatory verification workflows.
 > **Coordinate System:** Right-Handed **Z-Up** (`+X` Right, `+Y` Back, `-Y` Front, `+Z` Up, Ground `Z = 0`). Always visually verify your 3D work via `GET /render.png` after `POST /draw`, and enable `GPULIVE` so the user sees live Direct3D 11 PBR materials!
 
-Any AI agent (Antigravity, ChatGPT, Claude, Codex, Gemini, Cursor, Python, PowerShell, curl) can inspect and draw inside **CadSketch-Studio.exe** with **zero setup** using any of the 3 channels below:
+Any AI agent (Antigravity, ChatGPT, Claude, Codex, Gemini, Cursor, Python, PowerShell, curl) can inspect and draw inside **SANADCAD.exe** with **zero setup** using any of the 3 channels below:
 
 ---
 
-## Channel 1: Live HTTP REST API (When CadSketch-Studio.exe is open)
+## Channel 1: Live HTTP REST API (When SANADCAD.exe is open)
 Base URL: `http://127.0.0.1:18765`
 
 - **`GET http://127.0.0.1:18765/state`** — Returns full JSON scene state (all 3D objects, bounds, materials, selection).
@@ -1357,16 +1357,16 @@ TEXT3D text=""Villa 2026"" height=1.2 depth=0.3 material=""Gold""
 
 ---
 
-## Channel 2: Zero-Network File Drop (`ai-bridge/inbox/`)
+## Channel 2: Zero-Network File Drop (`./ai-bridge/inbox/`)
 Drop any `.txt`, `.ai`, `.json`, or `.py` file into:
-`./ai-bridge\inbox\`
-- CadSketch-Studio automatically executes it within 250ms, writes the result to `ai-bridge/outbox/`, and updates `ai-bridge/scene_state.json`.
+`./ai-bridge/inbox/`
+- SANAD CAD automatically executes it within 250ms, writes the result to `./ai-bridge/outbox/`, and updates `./ai-bridge/scene_state.json`.
 
 ---
 
 ## Channel 3: Headless CLI Automation (Even if GUI is closed)
 ```powershell
-./CadSketch-Studio.exe --ai ""CLEAR; STUDIO; GEAR 1.6 0.25 20 0.5 material='Gold'"" --save ""out.cadsketch"" --render ""out.png""
+./SANADCAD.exe --ai ""CLEAR; STUDIO; GEAR 1.6 0.25 20 0.5 material='Gold'"" --save ""out.cadsketch"" --render ""out.png""
 ```
 
 ---

@@ -16,16 +16,21 @@ obj/
 *.zip
 shaders/*.cso
 
-# Secrets, keys & local environment configs (NEVER commit)
+# Secrets, keys, certificates & local environment configs (NEVER commit)
 .env
 .env.*
 *.key
 *.pem
 *.pfx
 *.p12
+*.cer
+*.crt
 *.publishsettings
 *credentials*
 *secret*
+session_token.txt
+last_session.*
+recent_files.json
 
 # Runtime, local bridge & verification outputs
 validation-output/
