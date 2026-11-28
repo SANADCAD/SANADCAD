@@ -5,23 +5,36 @@
 </p>
 
 <p align="center">
+  <strong>ENGINEERING WITHOUT LIMITS · سند كاد</strong>
+</p>
+
+<p align="center">
   <a href="https://github.com/SANADCAD/SANADCAD/releases/latest">
     <img src="https://img.shields.io/badge/Download_SANAD_CAD-v2.5.0_(Windows_x64)-0078D4?style=for-the-badge&logo=windows" alt="Download SANAD CAD v2.5.0" />
   </a>
   <a href="https://github.com/SANADCAD/SANADCAD/actions">
     <img src="https://img.shields.io/github/actions/workflow/status/SANADCAD/SANADCAD/ci-build-test.yml?style=for-the-badge&label=CI%20Build" alt="CI Build" />
   </a>
+  <a href="./LICENSE">
+    <img src="https://img.shields.io/badge/License-AGPL--3.0-blue?style=for-the-badge" alt="License: AGPL-3.0" />
+  </a>
+  <a href="https://sanadcad.github.io/SANADCAD/">
+    <img src="https://img.shields.io/badge/Website-GitHub_Pages-10B981?style=for-the-badge" alt="Website" />
+  </a>
+  <a href="https://github.com/SANADCAD/SANADCAD/discussions">
+    <img src="https://img.shields.io/badge/Community-Discussions-8B5CF6?style=for-the-badge" alt="Discussions" />
+  </a>
 </p>
 
 **SANAD CAD** *(formerly CadSketch Studio)* is a high-performance Windows 3D CAD, BIM, Parametric Modeling, and Direct3D 11/12 GPU PBR & Path Tracing application built on **.NET 8 LTS (C# 12 + AVX2 SIMD)** and **HLSL Shader Model 5.0**.
 
-> **License Status:** Prepared under the proposed **AGPL-3.0** license ([LICENSE](./LICENSE)) pending final project owner sign-off. Do not distribute as final until approved by the project owner.
+---
 
 ## Screenshots & GPU Renders
 
 | Modeling Viewport | Architectural GPU PBR Render | Product Path-Traced Study |
-|---|---|---|
-| ![SANAD CAD Viewport](examples/studio-interface.png) | ![Architecture Render](examples/architecture-render.png) | ![Product Studio Render](pro-examples/product-studio-render.png) |
+| :---: | :---: | :---: |
+| <img src="examples/studio-interface.png" alt="SANAD CAD Viewport" width="280" /> | <img src="examples/architecture-render.png" alt="Architecture Render" width="280" /> | <img src="pro-examples/product-studio-render.png" alt="Product Studio Render" width="280" /> |
 
 ---
 
@@ -64,6 +77,7 @@
   ```
 
 ## Documentation
+- [USER_GUIDE.md](./USER_GUIDE.md) — **Beginner's Quick Start Guide (Arabic & English)**
 - [BUILDING.md](./BUILDING.md) — Clean-repo build & developer setup guide
 - [ARCHITECTURE.md](./ARCHITECTURE.md) — Modular engine architecture (Geometry, GPU, PBR, BIM, AI/MCP)
 - [DEVELOPMENT_COMPLETION_MATRIX.md](./DEVELOPMENT_COMPLETION_MATRIX.md) — Honest feature status (`VERIFIED` / `TESTED` / `PARTIAL` / `BLOCKED`)
