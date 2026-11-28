@@ -40,6 +40,7 @@ public static class AiAgentBridge {
    Directory.CreateDirectory(BridgeDir);
    Directory.CreateDirectory(InboxDir);
    Directory.CreateDirectory(OutboxDir);
+   EnsureSessionToken();
    WriteAgentGuide();
    WriteSceneStateSnapshot(window.Document, window.Workspace);
   } catch { }
@@ -61,6 +62,22 @@ public static class AiAgentBridge {
   try { if (tcpListener != null) tcpListener.Stop(); } catch { }
  }
 
+ static string sessionApiToken;
+ static string EnsureSessionToken() {
+  if (!string.IsNullOrEmpty(sessionApiToken)) return sessionApiToken;
+  byte[] rnd = new byte[24];
+  using (var rng = System.Security.Cryptography.RandomNumberGenerator.Create()) rng.GetBytes(rnd);
+  sessionApiToken = Convert.ToBase64String(rnd).Replace('+', '-').Replace('/', '_').TrimEnd('=');
+  try { SecurityAndStability.AtomicWriteText(Path.Combine(BridgeDir, "session_token.txt"), sessionApiToken); } catch { }
+  return sessionApiToken;
+ }
+ static bool ContainsSensitiveOperation(string path, string body) {
+  if (path != "/draw" && path != "/command" && path != "/exec" && path != "/ai" && path != "/mcp") return false;
+  if (string.IsNullOrWhiteSpace(body)) return false;
+  string up = body.ToUpperInvariant();
+  return System.Text.RegularExpressions.Regex.IsMatch(up, @"\b(SAVE|EXPORT|XREF|FLOORPLAN|SHEET)\b") ||
+   (System.Text.RegularExpressions.Regex.IsMatch(up, @"\b(RENDER|SCREENSHOT)\b") && up.Contains("PATH"));
+ }
  static void StartHttpServer(int port) {
   if (IsHttpListening) return;
   try {
@@ -160,6 +177,13 @@ public static class AiAgentBridge {
    if (method == "OPTIONS") {
     WriteHttpResponse(stream, 200, "text/plain", new byte[0]);
     return;
+   }
+   if (path == "/draw" || path == "/command" || path == "/exec" || path == "/ai" || path == "/mcp") {
+    string expectedToken = !string.IsNullOrEmpty(requiredToken) ? requiredToken : EnsureSessionToken();
+    if (ContainsSensitiveOperation(path, body) && providedToken != expectedToken) {
+     WriteHttpText(stream, 401, "application/json; charset=utf-8", "{\"ok\":false,\"error\":\"Authentication required for sensitive file/project operations. Provide X-CadSketch-Token.\"}");
+     return;
+    }
    }
 
    try {
