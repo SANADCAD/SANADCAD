@@ -54,6 +54,10 @@ jobs:
           rsync -avz --delete dist-web/ "$VPS_USER@$VPS_HOST:$VPS_DIR/"
 
       - name: Verify HTTPS Endpoint (if configured)
-        if: steps.check_secrets.outputs.configured == 'true' && secrets.HOSTINGER_HTTPS_URL != ''
+        if: steps.check_secrets.outputs.configured == 'true'
+        env:
+          HTTPS_URL: ${{ secrets.HOSTINGER_HTTPS_URL }}
         run: |
-          curl -fsSLI "${{ secrets.HOSTINGER_HTTPS_URL }}"
+          if [ -n "$HTTPS_URL" ]; then
+            curl -fsSLI "$HTTPS_URL"
+          fi
