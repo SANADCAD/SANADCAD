@@ -83,3 +83,7 @@
 - [DEVELOPMENT_COMPLETION_MATRIX.md](./DEVELOPMENT_COMPLETION_MATRIX.md) — Honest feature status (`VERIFIED` / `TESTED` / `PARTIAL` / `BLOCKED`)
 - [ROADMAP.md](./ROADMAP.md) — Actionable community development tasks
 - [CONTRIBUTING.md](./CONTRIBUTING.md) · [SECURITY.md](./SECURITY.md) · [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md) · [CHANGELOG.md](./CHANGELOG.md) · [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md)
+
+## Contact
+- **Project Maintainer Email:** `sanadcad@gmail.com`
+- **Community & Support:** [GitHub Discussions](https://github.com/SANADCAD/SANADCAD/discussions) · [Issues](https://github.com/SANADCAD/SANADCAD/issues)
