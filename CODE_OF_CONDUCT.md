@@ -12,4 +12,4 @@ We are committed to providing a welcoming, respectful, and inclusive environment
 - Publishing private information or unauthorized secrets.
 - Submitting intentionally malicious code, backdoors, or deceptive test results.
 
-Maintainers may remove unacceptable comments or restrict participation for repeated violations.
+Maintainers may remove unacceptable comments or restrict participation for repeated violations. To report an incident privately, contact **`waelll_ra@hotmail.com`**.

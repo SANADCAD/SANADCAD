@@ -1,7 +1,7 @@
 # Security Policy — SANAD CAD
 
 ## Reporting a Vulnerability
-Please **do not** open a public GitHub issue for security vulnerabilities. Report them privately to the project maintainers via GitHub Security Advisories or private maintainer contact.
+Please **do not** open a public GitHub issue for security vulnerabilities. Report them privately to the project maintainer at **`waelll_ra@hotmail.com`** or via GitHub Security Advisories.
 
 ## Built-In Security Controls
 - **Path Traversal Protection:** `SecurityAndStability.SanitizeSafePath` blocks `..` escapes and untrusted roots on `XREF` and AI Bridge file operations.
