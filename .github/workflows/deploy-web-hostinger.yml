@@ -26,7 +26,7 @@ jobs:
 
       - name: Checkout repository
         if: steps.check_secrets.outputs.configured == 'true'
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: Prepare static web documentation bundle
         if: steps.check_secrets.outputs.configured == 'true'
@@ -38,19 +38,25 @@ jobs:
 
       - name: Setup SSH Agent from GitHub Secrets
         if: steps.check_secrets.outputs.configured == 'true'
-        uses: webfactory/ssh-agent@v0.10.0
+        uses: webfactory/ssh-agent@e83874834305fe9a4a2997156cb26c5de65a8555 # v0.10.0
         with:
           ssh-private-key: ${{ secrets.HOSTINGER_SSH_KEY }}
 
-      - name: Add VPS Host Key & Sync over SSH
+      - name: Verify Pre-Configured SSH Host Key Fingerprint & Sync
         if: steps.check_secrets.outputs.configured == 'true'
         env:
           VPS_HOST: ${{ secrets.HOSTINGER_HOST }}
           VPS_USER: ${{ secrets.HOSTINGER_USER }}
           VPS_DIR: ${{ secrets.HOSTINGER_WEB_ROOT }}
+          VPS_KNOWN_HOSTS: ${{ secrets.HOSTINGER_SSH_KNOWN_HOSTS }}
         run: |
+          if [ -z "$VPS_KNOWN_HOSTS" ]; then
+            echo "ERROR: HOSTINGER_SSH_KNOWN_HOSTS secret is required to verify SSH server identity."
+            exit 1
+          fi
           mkdir -p ~/.ssh
-          ssh-keyscan -H "$VPS_HOST" >> ~/.ssh/known_hosts
+          printf '%s\n' "$VPS_KNOWN_HOSTS" > ~/.ssh/known_hosts
+          chmod 600 ~/.ssh/known_hosts
           rsync -avz --delete dist-web/ "$VPS_USER@$VPS_HOST:$VPS_DIR/"
 
       - name: Verify HTTPS Endpoint (if configured)
